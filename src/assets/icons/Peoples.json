@@ -1,0 +1,302 @@
+[
+  {
+    "title": "添加用户",
+    "name": "add-user",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "通讯录",
+    "name": "address-book",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "定时见面",
+    "name": "appointment",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "头像",
+    "name": "avatar",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "婴儿",
+    "name": "baby",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "课堂",
+    "name": "classroom",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "编辑姓名",
+    "name": "edit-name",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "众多用户",
+    "name": "every-user",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "举手",
+    "name": "hands",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "身份证",
+    "name": "id-card-h",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "身份证",
+    "name": "id-card-v",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "我的",
+    "name": "me",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "护照",
+    "name": "passport",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "人员",
+    "name": "people",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "人员下",
+    "name": "people-bottom",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "人像卡片下",
+    "name": "people-bottom-card",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "删除用户",
+    "name": "people-delete",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "删除用户",
+    "name": "people-delete-one",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "用户下载",
+    "name": "people-download",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "人员左",
+    "name": "people-left",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "减少人群",
+    "name": "people-minus",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "减少人群",
+    "name": "people-minus-one",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "添加人群",
+    "name": "people-plus",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "添加人群",
+    "name": "people-plus-one",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "人员右",
+    "name": "people-right",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "人身安全",
+    "name": "people-safe",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "人身安全1",
+    "name": "people-safe-one",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "搜索用户",
+    "name": "people-search",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "搜索用户",
+    "name": "people-search-one",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "人员说话",
+    "name": "people-speak",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "人员上",
+    "name": "people-top",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "人像卡片上",
+    "name": "people-top-card",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "人员屏蔽",
+    "name": "people-unknown",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "用户上传",
+    "name": "people-upload",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "人群",
+    "name": "peoples",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "人群",
+    "name": "peoples-two",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "收藏好友",
+    "name": "personal-collection",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "个人隐私",
+    "name": "personal-privacy",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "卫生间",
+    "name": "public-toilet",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "减少用户",
+    "name": "reduce-user",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "正确用户",
+    "name": "right-user",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "人员调动",
+    "name": "turn-around",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "用户",
+    "name": "user",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "商务用户",
+    "name": "user-business",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "用户定位",
+    "name": "user-positioning",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "用户互传",
+    "name": "user-to-user-transmission",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "微信附近的人",
+    "name": "weixin-people-nearby",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "女人",
+    "name": "woman",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "女",
+    "name": "women",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  },
+  {
+    "title": "错误用户",
+    "name": "wrong-user",
+    "category": "Peoples",
+    "categoryCN": "用户人名"
+  }
+]

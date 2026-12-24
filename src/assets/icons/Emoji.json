@@ -1,0 +1,224 @@
+[
+  {
+    "title": "生气",
+    "name": "angry-face",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "圆嘴",
+    "name": "anguished-face",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "张大嘴",
+    "name": "astonished-face",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "抿嘴闭眼",
+    "name": "confounded-face",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "别嘴",
+    "name": "confused-face",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "失落",
+    "name": "disappointed-face",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "闭眼生气",
+    "name": "distraught-face",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "张嘴晕",
+    "name": "dizzy-face",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "开心",
+    "name": "emotion-happy",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "不开心",
+    "name": "emotion-unhappy",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "无语脸",
+    "name": "expressionless-face",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "大眼笑",
+    "name": "face-with-smiling-open-eyes",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "无嘴脸",
+    "name": "face-without-mouth",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "别嘴生气",
+    "name": "frowning-face-whit-open-mouth",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "呲牙张嘴",
+    "name": "grimacing-face",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "开心",
+    "name": "grinning-face",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "张嘴笑",
+    "name": "grinning-face-with-open-mouth",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "笑眯眼",
+    "name": "grinning-face-with-squinting-eyes",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "闭眼笑",
+    "name": "grinning-face-with-tightly-closed-eyes",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "张嘴闭眼笑",
+    "name": "grinning-face-with-tightly-closed-eyes-open-mouth",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "哭",
+    "name": "loudly-crying-face",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "张嘴哭",
+    "name": "loudly-crying-face-whit-open-mouth",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "正常标签",
+    "name": "neutral-face",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "愤怒",
+    "name": "pouting-face",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "笑眯眼",
+    "name": "relieved-face",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "轻微沮丧",
+    "name": "slightly-frowning-face-whit-open-mouth",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "微笑",
+    "name": "slightly-smiling-face",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "囧笑",
+    "name": "sly-face-whit-smile",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "笑脸",
+    "name": "smiling-face",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "笑眯眼",
+    "name": "smiling-face-with-squinting-eyes",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "惊讶张嘴",
+    "name": "surprised-face-with-open-big-mouth",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "惊讶",
+    "name": "surprised-face-with-open-mouth",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "翻转笑脸",
+    "name": "upside-down-face",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "沮丧",
+    "name": "weary-face",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "眨眼睛",
+    "name": "winking-face",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "眨一个眼睛",
+    "name": "winking-face-with-open-eyes",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  },
+  {
+    "title": "担心",
+    "name": "worried-face",
+    "category": "Emoji",
+    "categoryCN": "表情"
+  }
+]

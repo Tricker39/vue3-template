@@ -1,0 +1,80 @@
+[
+  {
+    "title": "色卡",
+    "name": "color-card",
+    "category": "Measurement",
+    "categoryCN": "测量 & 试验"
+  },
+  {
+    "title": "圆规",
+    "name": "compass",
+    "category": "Measurement",
+    "categoryCN": "测量 & 试验"
+  },
+  {
+    "title": "试管",
+    "name": "cuvette",
+    "category": "Measurement",
+    "categoryCN": "测量 & 试验"
+  },
+  {
+    "title": "实验",
+    "name": "experiment",
+    "category": "Measurement",
+    "categoryCN": "测量 & 试验"
+  },
+  {
+    "title": "实验",
+    "name": "experiment-one",
+    "category": "Measurement",
+    "categoryCN": "测量 & 试验"
+  },
+  {
+    "title": "三角杯",
+    "name": "flask",
+    "category": "Measurement",
+    "categoryCN": "测量 & 试验"
+  },
+  {
+    "title": "尺子2",
+    "name": "rule-two",
+    "category": "Measurement",
+    "categoryCN": "测量 & 试验"
+  },
+  {
+    "title": "尺子",
+    "name": "ruler",
+    "category": "Measurement",
+    "categoryCN": "测量 & 试验"
+  },
+  {
+    "title": "尺子1",
+    "name": "ruler-one",
+    "category": "Measurement",
+    "categoryCN": "测量 & 试验"
+  },
+  {
+    "title": "试管",
+    "name": "test-tube",
+    "category": "Measurement",
+    "categoryCN": "测量 & 试验"
+  },
+  {
+    "title": "温度计",
+    "name": "thermometer",
+    "category": "Measurement",
+    "categoryCN": "测量 & 试验"
+  },
+  {
+    "title": "三角尺",
+    "name": "triangle-ruler",
+    "category": "Measurement",
+    "categoryCN": "测量 & 试验"
+  },
+  {
+    "title": "试管",
+    "name": "vial",
+    "category": "Measurement",
+    "categoryCN": "测量 & 试验"
+  }
+]

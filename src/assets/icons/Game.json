@@ -1,0 +1,218 @@
+[
+  {
+    "title": "加减乘除",
+    "name": "arithmetic-buttons",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "方向键",
+    "name": "arrow-keys",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "俄罗斯方块",
+    "name": "block-eight",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "俄罗斯方块",
+    "name": "block-five",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "俄罗斯方块",
+    "name": "block-four",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "俄罗斯方块",
+    "name": "block-nine",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "俄罗斯方块",
+    "name": "block-one",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "俄罗斯方块",
+    "name": "block-seven",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "俄罗斯方块",
+    "name": "block-six",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "俄罗斯方块",
+    "name": "block-ten",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "俄罗斯方块",
+    "name": "block-three",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "俄罗斯方块",
+    "name": "block-two",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "游戏",
+    "name": "game",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "游戏手柄",
+    "name": "game-handle",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "游戏机",
+    "name": "game-ps",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "幽灵",
+    "name": "ghost",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "掌机",
+    "name": "handheld",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "手柄A",
+    "name": "handle-a",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "手柄B",
+    "name": "handle-b",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "手柄C",
+    "name": "handle-c",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "手柄下",
+    "name": "handle-down",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "手柄左",
+    "name": "handle-left",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "手柄右",
+    "name": "handle-right",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "手柄圆圈",
+    "name": "handle-round",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "手柄方形",
+    "name": "handle-square",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "手柄三角形",
+    "name": "handle-triangle",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "手柄上",
+    "name": "handle-up",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "手柄X",
+    "name": "handle-x",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "手柄Y",
+    "name": "handle-y",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "手柄Z",
+    "name": "handle-z",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "游戏摇杆",
+    "name": "joystick",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "任天堂游戏机",
+    "name": "nintendo-switch",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "扑克",
+    "name": "poker",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "拼图",
+    "name": "puzzle",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "骷髅",
+    "name": "skull",
+    "category": "Game",
+    "categoryCN": "游戏"
+  },
+  {
+    "title": "奖杯",
+    "name": "trophy",
+    "category": "Game",
+    "categoryCN": "游戏"
+  }
+]

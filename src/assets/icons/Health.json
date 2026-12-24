@@ -1,0 +1,422 @@
+[
+  {
+    "title": "腹部",
+    "name": "abdominal",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "救护车",
+    "name": "ambulance",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "防腐",
+    "name": "anti-corrosion",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "奶瓶",
+    "name": "bottle",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "大脑",
+    "name": "brain",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "心电",
+    "name": "cardioelectric",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "细胞",
+    "name": "cell",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "胸部",
+    "name": "chest",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "成份",
+    "name": "composition",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "红十字",
+    "name": "cross-society",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "检测",
+    "name": "detection",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "心电图2",
+    "name": "ecg",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "脑电图",
+    "name": "eeg",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "内分泌",
+    "name": "endocrine",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "眼睛",
+    "name": "eyes",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "口罩2",
+    "name": "facial-mask",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "急救箱",
+    "name": "first-aid-kit",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "肠胃",
+    "name": "gastrointestinal",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "纱布",
+    "name": "gauze",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "全科",
+    "name": "general-branch",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "病菌",
+    "name": "germs",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "心脏",
+    "name": "heart",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "心率",
+    "name": "heart-rate",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "医院",
+    "name": "hospital",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "病床",
+    "name": "hospital-bed",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "医院4",
+    "name": "hospital-four",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "医院3",
+    "name": "hospital-three",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "点滴",
+    "name": "infusion",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "打针",
+    "name": "injection",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "爱心",
+    "name": "love-and-help",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "肺",
+    "name": "lung",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "口罩",
+    "name": "mask",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "医疗箱",
+    "name": "medical-box",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "医疗档案",
+    "name": "medical-files",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "医学标志",
+    "name": "medical-mark",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "药罐",
+    "name": "medicine-bottle",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "药瓶",
+    "name": "medicine-bottle-one",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "药箱",
+    "name": "medicine-chest",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "显微镜",
+    "name": "microscope",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "鼻腔",
+    "name": "nasal",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "针",
+    "name": "needle",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "燕窝",
+    "name": "nests",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "神经",
+    "name": "neural",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "核磁共振",
+    "name": "nmr",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "护士帽",
+    "name": "nurse-cap",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "营养",
+    "name": "nutrition",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "骨科",
+    "name": "orthopedic",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "其他",
+    "name": "other",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "全景水平",
+    "name": "panorama-horizontal",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "经期",
+    "name": "period",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "农药",
+    "name": "pesticide",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "药丸2",
+    "name": "pill",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "药丸",
+    "name": "pills",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "整形科",
+    "name": "plastic-surgery",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "孕妇",
+    "name": "pregnant-women",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "处方",
+    "name": "prescription",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "纯天然",
+    "name": "pure-natural",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "红十字",
+    "name": "red-cross",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "肾",
+    "name": "renal",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "安全检索",
+    "name": "safe-retrieval",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "精子",
+    "name": "sperm",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "听诊器",
+    "name": "stethoscope",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "燕子",
+    "name": "swallow",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "牙齿",
+    "name": "teeth",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "温度计1",
+    "name": "thermometer-one",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "毒素",
+    "name": "toxins",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "中药",
+    "name": "traditional-chinese-medicine",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "子宫",
+    "name": "uterus",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "腰围",
+    "name": "waistline",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  },
+  {
+    "title": "体重",
+    "name": "weight",
+    "category": "Health",
+    "categoryCN": "医疗健康"
+  }
+]

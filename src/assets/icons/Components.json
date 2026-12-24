@@ -1,0 +1,50 @@
+[
+  {
+    "title": "轮播",
+    "name": "carousel",
+    "category": "Components",
+    "categoryCN": "界面组件"
+  },
+  {
+    "title": "检查列表",
+    "name": "checklist",
+    "category": "Components",
+    "categoryCN": "界面组件"
+  },
+  {
+    "title": "页面",
+    "name": "page",
+    "category": "Components",
+    "categoryCN": "界面组件"
+  },
+  {
+    "title": "页面模版",
+    "name": "page-template",
+    "category": "Components",
+    "categoryCN": "界面组件"
+  },
+  {
+    "title": "调色盘",
+    "name": "platte",
+    "category": "Components",
+    "categoryCN": "界面组件"
+  },
+  {
+    "title": "切换按钮",
+    "name": "switch-button",
+    "category": "Components",
+    "categoryCN": "界面组件"
+  },
+  {
+    "title": "表格",
+    "name": "table-file",
+    "category": "Components",
+    "categoryCN": "界面组件"
+  },
+  {
+    "title": "树结构",
+    "name": "tree-list",
+    "category": "Components",
+    "categoryCN": "界面组件"
+  }
+]

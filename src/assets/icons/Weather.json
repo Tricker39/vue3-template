@@ -1,0 +1,98 @@
+[
+  {
+    "title": "多云",
+    "name": "cloudy",
+    "category": "Weather",
+    "categoryCN": "天气"
+  },
+  {
+    "title": "夜间多云",
+    "name": "cloudy-night",
+    "category": "Weather",
+    "categoryCN": "天气"
+  },
+  {
+    "title": "大雾",
+    "name": "fog",
+    "category": "Weather",
+    "categoryCN": "天气"
+  },
+  {
+    "title": "大雨",
+    "name": "heavy-rain",
+    "category": "Weather",
+    "categoryCN": "天气"
+  },
+  {
+    "title": "大风",
+    "name": "heavy-wind",
+    "category": "Weather",
+    "categoryCN": "天气"
+  },
+  {
+    "title": "小雨",
+    "name": "light-rain",
+    "category": "Weather",
+    "categoryCN": "天气"
+  },
+  {
+    "title": "月亮",
+    "name": "moon",
+    "category": "Weather",
+    "categoryCN": "天气"
+  },
+  {
+    "title": "沙尘暴",
+    "name": "sandstorm",
+    "category": "Weather",
+    "categoryCN": "天气"
+  },
+  {
+    "title": "下雪",
+    "name": "snow",
+    "category": "Weather",
+    "categoryCN": "天气"
+  },
+  {
+    "title": "雪花",
+    "name": "snowflake",
+    "category": "Weather",
+    "categoryCN": "天气"
+  },
+  {
+    "title": "太阳",
+    "name": "sun",
+    "category": "Weather",
+    "categoryCN": "天气"
+  },
+  {
+    "title": "太阳1",
+    "name": "sun-one",
+    "category": "Weather",
+    "categoryCN": "天气"
+  },
+  {
+    "title": "晴天",
+    "name": "sunny",
+    "category": "Weather",
+    "categoryCN": "天气"
+  },
+  {
+    "title": "雷雨",
+    "name": "thunderstorm",
+    "category": "Weather",
+    "categoryCN": "天气"
+  },
+  {
+    "title": "雷雨",
+    "name": "thunderstorm-one",
+    "category": "Weather",
+    "categoryCN": "天气"
+  },
+  {
+    "title": "刮风",
+    "name": "wind",
+    "category": "Weather",
+    "categoryCN": "天气"
+  }
+]

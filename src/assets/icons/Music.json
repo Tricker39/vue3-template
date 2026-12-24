@@ -1,0 +1,344 @@
+[
+  {
+    "title": "声波",
+    "name": "acoustic",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "添加音乐",
+    "name": "add-music",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "AirPods",
+    "name": "airpods",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "上课铃",
+    "name": "bell-ring",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "轮播视频",
+    "name": "carousel-video",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "关闭提醒",
+    "name": "close-remind",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "收藏音乐",
+    "name": "collection-records",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "关注",
+    "name": "concern",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "娱乐",
+    "name": "entertainment",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "胶片",
+    "name": "film",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "电台",
+    "name": "fm",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "耳机声音",
+    "name": "headphone-sound",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "耳机",
+    "name": "headset",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "耳机",
+    "name": "headset-one",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "添加列表",
+    "name": "list-add",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "摄像",
+    "name": "monitor",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "关闭摄像",
+    "name": "monitor-off",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "音波控制",
+    "name": "monitor-two",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "电影",
+    "name": "movie",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "影视板",
+    "name": "movie-board",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "音乐",
+    "name": "music",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "音乐cd",
+    "name": "music-cd",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "音乐菜单",
+    "name": "music-list",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "音乐菜单",
+    "name": "music-menu",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "音乐",
+    "name": "music-one",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "音乐律动",
+    "name": "music-rhythm",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "静音",
+    "name": "mute",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "暂停",
+    "name": "pause",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "暂停",
+    "name": "pause-one",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "演出",
+    "name": "performance",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "钢琴",
+    "name": "piano",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "播放",
+    "name": "play",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "播放",
+    "name": "play-one",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "播放出错",
+    "name": "play-wrong",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "播放进度",
+    "name": "playback-progress",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "幻灯片",
+    "name": "ppt",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "唱片集",
+    "name": "record",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "光盘",
+    "name": "record-disc",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "提醒",
+    "name": "remind",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "无效提醒",
+    "name": "remind-disable",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "播放5次",
+    "name": "replay-five",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "重新播放",
+    "name": "replay-music",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "信号强度",
+    "name": "signal-strength",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "音波",
+    "name": "sound-wave",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "磁带",
+    "name": "tape",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "视频",
+    "name": "video",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "录音",
+    "name": "voice",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "关闭录音",
+    "name": "voice-off",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "声音",
+    "name": "voice-one",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "语音信息",
+    "name": "voicemail",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "音量减小",
+    "name": "volume-down",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "静音",
+    "name": "volume-mute",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "声音-大",
+    "name": "volume-notice",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "声音-小",
+    "name": "volume-small",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "音量增大",
+    "name": "volume-up",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "左音波",
+    "name": "waves-left",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  },
+  {
+    "title": "右音波",
+    "name": "waves-right",
+    "category": "Music",
+    "categoryCN": "多媒体音乐"
+  }
+]

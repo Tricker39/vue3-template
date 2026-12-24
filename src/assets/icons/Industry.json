@@ -1,0 +1,158 @@
+[
+  {
+    "title": "电钻",
+    "name": "electric-drill",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "工程牌",
+    "name": "engineering-brand",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "工程车",
+    "name": "engineering-vehicle",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "灭火器",
+    "name": "fire-extinguisher-one",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "铁锤",
+    "name": "hammer-and-anvil",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "加热电阻",
+    "name": "heater-resistor",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "安全帽",
+    "name": "helmet-one",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "电子秤",
+    "name": "industrial-scales",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "梯子",
+    "name": "ladder",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "梯子1",
+    "name": "ladder-one",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "观测仪",
+    "name": "land-surveying",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "发光二极管",
+    "name": "led-diode",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "工业油漆",
+    "name": "oil-industry",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "震荡器",
+    "name": "oscillator",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "汽油",
+    "name": "petrol",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "电位器",
+    "name": "potentiometer",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "电阻器",
+    "name": "resistor",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "机器人2",
+    "name": "robot-two",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "测量",
+    "name": "scale-one",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "螺丝刀",
+    "name": "screwdriver",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "太阳能",
+    "name": "solar-energy-one",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "扳手",
+    "name": "spanner",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "堆栈灯",
+    "name": "stack-light",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "卷尺",
+    "name": "tape-measure",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "风力发电机",
+    "name": "wind-turbine",
+    "category": "Industry",
+    "categoryCN": "工业"
+  },
+  {
+    "title": "工人",
+    "name": "worker",
+    "category": "Industry",
+    "categoryCN": "工业"
+  }
+]

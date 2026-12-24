@@ -1,0 +1,728 @@
+[
+  {
+    "title": "广告产品",
+    "name": "ad-product",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "API 应用",
+    "name": "api-app",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "切换",
+    "name": "app-switch",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "应用",
+    "name": "application-one",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "关联",
+    "name": "association",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "星号",
+    "name": "asterisk",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "徽章提醒",
+    "name": "badge",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "奔驰",
+    "name": "benz",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "模块箭头",
+    "name": "blocks-and-arrows",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "分类管理",
+    "name": "category-management",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "圆圈",
+    "name": "circle-five-line",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "圆圈",
+    "name": "circle-four",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "圆圈",
+    "name": "circle-four-line",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "圆圈",
+    "name": "circle-three",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "圆圈",
+    "name": "circle-two-line",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "圆形和三角",
+    "name": "circles-and-triangles",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "圆圈",
+    "name": "circles-seven",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "圆形连接",
+    "name": "circular-connection",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "圆锥",
+    "name": "cone",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "坐标系",
+    "name": "cones",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "汇聚网关",
+    "name": "converging-gateway",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "坐标系统",
+    "name": "coordinate-system",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "交叉环",
+    "name": "cross-ring",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "魔比斯环",
+    "name": "cross-ring-two",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "皇冠",
+    "name": "crown-two",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "魔方",
+    "name": "cube",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "魔方",
+    "name": "cube-five",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "魔方",
+    "name": "cube-four",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "魔方",
+    "name": "cube-three",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "魔方",
+    "name": "cube-two",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "循环箭头",
+    "name": "cycle-arrow",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "循环",
+    "name": "cycle-one",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "圆柱",
+    "name": "cylinder",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "显示屏",
+    "name": "display",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "无穷尽",
+    "name": "endless",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "错误提示",
+    "name": "error-prompt",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "排他网关",
+    "name": "exclusive-gateway",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "导出",
+    "name": "export",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "外部传输",
+    "name": "external-transmission",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "组件",
+    "name": "figma-component",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "解除组件",
+    "name": "figma-reset-instance",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "五个椭圆",
+    "name": "five-ellipses",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "四个箭头",
+    "name": "four-arrows",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "四片叶子",
+    "name": "four-leaves",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "四点连接",
+    "name": "four-point-connection",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "四点连接",
+    "name": "four-round-point-connection",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "游戏表情",
+    "name": "game-emoji",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "几何花",
+    "name": "geometric-flowers",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "图形设计",
+    "name": "graphic-design",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "图形组合",
+    "name": "graphic-design-two",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "圆形组合",
+    "name": "graphic-stitching",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "圆形组合",
+    "name": "graphic-stitching-four",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "圆形组合",
+    "name": "graphic-stitching-three",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "光晕",
+    "name": "halo",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "六边条",
+    "name": "hexagon-strip",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "六边立体",
+    "name": "hexagonal",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "包容网关",
+    "name": "inclusive-gateway",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "内部数据\n",
+    "name": "internal-data",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "内部传输",
+    "name": "internal-transmission",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "关键线",
+    "name": "keyline",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "半圆",
+    "name": "misaligned-semicircle",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "多圆形",
+    "name": "multi-circular",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "多方形",
+    "name": "multi-rectangle",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "多圆环",
+    "name": "multi-ring",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "多三角",
+    "name": "multi-triangular",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "多三角",
+    "name": "multi-triangular-four",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "多三角",
+    "name": "multi-triangular-three",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "多三角",
+    "name": "multi-triangular-two",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "多层圆球",
+    "name": "multilayer-sphere",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "嵌套箭头",
+    "name": "nested-arrows",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "九点连接",
+    "name": "nine-points-connected",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "旋转",
+    "name": "one-third-rotation",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "打开",
+    "name": "open-one",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "出库",
+    "name": "outbound",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "椭圆爱心",
+    "name": "oval-love",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "椭圆爱心",
+    "name": "oval-love-two",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "并行网关",
+    "name": "parallel-gateway",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "纹路",
+    "name": "process-line",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "四棱锥",
+    "name": "quadrangular-pyramid",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "矩形撕裂",
+    "name": "rectangle-tear",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "大X",
+    "name": "rectangle-x",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "图形连接",
+    "name": "rectangular-circular-connection",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "图形分割",
+    "name": "rectangular-circular-separation",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "矩形椎体",
+    "name": "rectangular-vertebra",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "三角形",
+    "name": "refraction",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "同向运行",
+    "name": "reverse-operation-in",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "逆向运行",
+    "name": "reverse-operation-out",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "右运行",
+    "name": "right-run",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "圆形卡钳",
+    "name": "round-caliper",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "圆形扭曲",
+    "name": "round-distortion",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "圆形遮罩",
+    "name": "round-mask",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "左运行",
+    "name": "run-left",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "销售",
+    "name": "sales-report",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "搜索引擎",
+    "name": "seo",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "圆形连接",
+    "name": "six-circular-connection",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "六个点",
+    "name": "six-points",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "智能优化",
+    "name": "smart-optimization",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "圆球",
+    "name": "sphere",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "分离",
+    "name": "split-branch",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "嵌套图形",
+    "name": "stereo-nesting",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "立体透视",
+    "name": "stereo-perspective",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "切换对比",
+    "name": "switch-contrast",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "双X符号",
+    "name": "symbol-double-x",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "对称",
+    "name": "symmetry",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "同步",
+    "name": "sync",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "报表",
+    "name": "table-report",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "纹理",
+    "name": "texture",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "纹理",
+    "name": "texture-two",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "三个菱形",
+    "name": "three-hexagons",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "三斜杠",
+    "name": "three-slashes",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "三个三角",
+    "name": "three-triangles",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "宝箱",
+    "name": "treasure-chest",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "三角圆矩形",
+    "name": "triangle-round-rectangle",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "三棱锥",
+    "name": "triangular-pyramid",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "两个椭圆",
+    "name": "two-ellipses",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "双半圆",
+    "name": "two-semicircles",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "星星",
+    "name": "two-triangles",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "两个三角",
+    "name": "two-triangles-two",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "更新",
+    "name": "update-rotation",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "入库",
+    "name": "warehousing",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  },
+  {
+    "title": "旋风",
+    "name": "whirlwind",
+    "category": "Abstract",
+    "categoryCN": "抽象图形"
+  }
+]

@@ -1,0 +1,2186 @@
+[
+  {
+    "title": "添加",
+    "name": "add-four",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "添加同级条目",
+    "name": "add-item",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "增加模式",
+    "name": "add-mode",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "增加图片",
+    "name": "add-pic",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "添加子条目",
+    "name": "add-subset",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文字大小",
+    "name": "add-text",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文字",
+    "name": "add-text-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "添加",
+    "name": "add-three",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "相邻条目",
+    "name": "adjacent-item",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "加减调整",
+    "name": "adjustment",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "传入",
+    "name": "afferent",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "传入",
+    "name": "afferent-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "底对齐",
+    "name": "align-bottom",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "下对齐2",
+    "name": "align-bottom-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "水平居中对齐2",
+    "name": "align-horizontal-center-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "水平对齐",
+    "name": "align-horizontally",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "左对齐",
+    "name": "align-left",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文字左对齐",
+    "name": "align-left-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "左对齐2",
+    "name": "align-left-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "右对齐",
+    "name": "align-right",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文字右对齐",
+    "name": "align-right-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "右对齐2",
+    "name": "align-right-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文字两边对齐",
+    "name": "align-text-both",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文字两边对齐1",
+    "name": "align-text-both-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文字底对齐",
+    "name": "align-text-bottom",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文字底对齐1",
+    "name": "align-text-bottom-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文字居中",
+    "name": "align-text-center",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文字居中1",
+    "name": "align-text-center-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文字居左",
+    "name": "align-text-left",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文字居左1",
+    "name": "align-text-left-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文字中间对齐",
+    "name": "align-text-middle",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文字中间对齐1",
+    "name": "align-text-middle-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文字居右",
+    "name": "align-text-right",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文字居右1",
+    "name": "align-text-right-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文字顶对齐",
+    "name": "align-text-top",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文字顶对齐1",
+    "name": "align-text-top-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "顶对齐",
+    "name": "align-top",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "上对齐2",
+    "name": "align-top-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "垂直居中对齐2",
+    "name": "align-vertical-center-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "垂直对齐",
+    "name": "align-vertically",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "底部中心对齐",
+    "name": "alignment-bottom-center",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "底部左对齐",
+    "name": "alignment-bottom-left",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "底部右对齐",
+    "name": "alignment-bottom-right",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "水平下对齐",
+    "name": "alignment-horizontal-bottom",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "水平居中对齐",
+    "name": "alignment-horizontal-center",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "水平上对齐",
+    "name": "alignment-horizontal-top",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "左侧下对齐",
+    "name": "alignment-left-bottom",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "左侧居中对齐",
+    "name": "alignment-left-center",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "左侧上对齐",
+    "name": "alignment-left-top",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "右侧下对齐",
+    "name": "alignment-right-bottom",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "右侧居中对齐",
+    "name": "alignment-right-center",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "右侧上对齐",
+    "name": "alignment-right-top",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "顶部居中对齐",
+    "name": "alignment-top-center",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "顶部左对齐",
+    "name": "alignment-top-left",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "顶部右对齐",
+    "name": "alignment-top-right",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "垂直居中对齐",
+    "name": "alignment-vertical-center",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "垂直左对齐",
+    "name": "alignment-vertical-left",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "垂直右对齐",
+    "name": "alignment-vertical-right",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "字母顺序",
+    "name": "alphabetical-sorting",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "字母倒序",
+    "name": "alphabetical-sorting-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "光圈优先",
+    "name": "aperture-priority",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "应用菜单",
+    "name": "application-menu",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "应用",
+    "name": "application-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "自定对焦",
+    "name": "auto-focus",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "自动高度1",
+    "name": "auto-height-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "自动行高",
+    "name": "auto-line-height",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "自动列宽",
+    "name": "auto-line-width",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "自动宽度",
+    "name": "auto-width",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "自动宽度1",
+    "name": "auto-width-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "上一步",
+    "name": "back",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "背景颜色",
+    "name": "background-color",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "行内公式",
+    "name": "block",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "底栏",
+    "name": "bottom-bar",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "亮度",
+    "name": "brightness",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "上层",
+    "name": "bring-forward",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "最上层",
+    "name": "bring-to-front",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "移到前面",
+    "name": "bring-to-front-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "字节跳动小程序",
+    "name": "bytedance-applets",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "日历",
+    "name": "calendar",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "居中对齐",
+    "name": "center-alignment",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "数据图",
+    "name": "chart-pie-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "对勾",
+    "name": "check-correct",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "多选框",
+    "name": "checkbox",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "清除",
+    "name": "clear",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "清除格式",
+    "name": "clear-format",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "代码",
+    "name": "code",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "大括号",
+    "name": "code-brackets",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "下载代码",
+    "name": "code-download",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "列",
+    "name": "column",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "组件",
+    "name": "components",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "复制",
+    "name": "copy",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "复制链接",
+    "name": "copy-link",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "曲线调整",
+    "name": "curve-adjustment",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "裁切",
+    "name": "cutting",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "裁切",
+    "name": "cutting-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "故障图",
+    "name": "damage-map",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "夜晚模式",
+    "name": "dark-mode",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "链接",
+    "name": "deeplink",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "删除",
+    "name": "delete",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "删除5",
+    "name": "delete-five",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "删除4",
+    "name": "delete-four",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "删除模式",
+    "name": "delete-mode",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "删除",
+    "name": "delete-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "删除主题",
+    "name": "delete-themes",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "删除",
+    "name": "delete-three",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "差异集",
+    "name": "difference-set",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "方向",
+    "name": "direction",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "方向校准",
+    "name": "direction-adjustment",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "方向校准",
+    "name": "direction-adjustment-three",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "方向校准",
+    "name": "direction-adjustment-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "扭曲",
+    "name": "distortion",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "水平间距分布",
+    "name": "distribute-horizontal-spacing",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "水平分布",
+    "name": "distribute-horizontally",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "垂直间距分布",
+    "name": "distribute-vertical-spacing",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "垂直分布",
+    "name": "distribute-vertically",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "分界线",
+    "name": "dividing-line",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "分割线",
+    "name": "dividing-line-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "完成全部",
+    "name": "done-all",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "点",
+    "name": "dot",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "下载",
+    "name": "download-four",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "拖拽",
+    "name": "drag",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "下拉列表",
+    "name": "drop-down-list",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "下投影",
+    "name": "drop-shadow-down",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "左投影",
+    "name": "drop-shadow-left",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "右投影",
+    "name": "drop-shadow-right",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "上投影",
+    "name": "drop-shadow-up",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "编辑",
+    "name": "edit",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "影片剪辑",
+    "name": "edit-movie",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "编辑1",
+    "name": "edit-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "编辑2",
+    "name": "edit-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "剪辑",
+    "name": "editing",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "电波",
+    "name": "electric-wave",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "端点位移",
+    "name": "endpoint-displacement",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "方头端点",
+    "name": "endpoint-flat",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "圆头端点",
+    "name": "endpoint-round",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "平头端点",
+    "name": "endpoint-square",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "输入键盘",
+    "name": "enter-the-keyboard",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "等比",
+    "name": "equal-ratio",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "表格",
+    "name": "excel-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "排除选择",
+    "name": "exclude-selection",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "展开",
+    "name": "expand-down",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "展开",
+    "name": "expand-left",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "左右扩大",
+    "name": "expand-left-and-right",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "展开",
+    "name": "expand-right",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "展开",
+    "name": "expand-up",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "拓展",
+    "name": "extend",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "筛选",
+    "name": "filter",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "筛选1",
+    "name": "filter-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "查找",
+    "name": "find",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "闪光模式",
+    "name": "flashlamp",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "水平翻转",
+    "name": "flip-horizontally",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "垂直翻转",
+    "name": "flip-vertically",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "对焦",
+    "name": "focus",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "对焦1",
+    "name": "focus-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "字号大小",
+    "name": "font-size",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "格式刷",
+    "name": "format-brush",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "公式",
+    "name": "formula",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "冻结列",
+    "name": "freeze-column",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "冻结行",
+    "name": "freeze-line",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "冻结行列",
+    "name": "freezing-line-column",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "全局放大",
+    "name": "full-screen",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "选择",
+    "name": "full-selection",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "全宽",
+    "name": "fullwidth",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "继续",
+    "name": "go-on",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "四宫格",
+    "name": "grid-four",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "九宫格",
+    "name": "grid-nine",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "16宫格",
+    "name": "grid-sixteen",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "网格3",
+    "name": "grid-three",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "网格2",
+    "name": "grid-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "成组",
+    "name": "group",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "h",
+    "name": "h",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "标题",
+    "name": "h1",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "标题1",
+    "name": "h2",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "标题2",
+    "name": "h3",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "帮助中心",
+    "name": "helpcenter",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "高亮",
+    "name": "high-light",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "水平间距",
+    "name": "horizontal-spacing-between-items",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "水平整理",
+    "name": "horizontal-tidy-up",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "水平居中对齐",
+    "name": "horizontally-centered",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "进出口",
+    "name": "import-and-export",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "增加小数位",
+    "name": "increase-the-scale",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "左缩进",
+    "name": "indent-left",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "右缩进",
+    "name": "indent-right",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "块公式",
+    "name": "inline",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "内左下投影",
+    "name": "inner-shadow-bottom-left",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "内右下投影",
+    "name": "inner-shadow-bottom-right",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "内下投影",
+    "name": "inner-shadow-down",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "内左投影",
+    "name": "inner-shadow-left",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "内右投影",
+    "name": "inner-shadow-right",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "内左上投影",
+    "name": "inner-shadow-top-left",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "内右上投影",
+    "name": "inner-shadow-top-right",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "内上投影",
+    "name": "inner-shadow-up",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "插入表",
+    "name": "insert-table",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "半自动模式",
+    "name": "intermediate-mode",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "内部扩大",
+    "name": "internal-expansion",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "内部缩小",
+    "name": "internal-reduction",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "相交选择",
+    "name": "intersect-selection",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "交集",
+    "name": "intersection",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "反转镜头",
+    "name": "invert-camera",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "钥匙1",
+    "name": "key-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "钥匙2",
+    "name": "key-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "图层",
+    "name": "layers",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "布局5",
+    "name": "layout-five",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "布局4",
+    "name": "layout-four",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "布局1",
+    "name": "layout-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "布局3",
+    "name": "layout-three",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "布局2",
+    "name": "layout-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "左对齐",
+    "name": "left-alignment",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "左栏",
+    "name": "left-bar",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "向左展开",
+    "name": "left-expand",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "镜头对准",
+    "name": "lens-alignment",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "水平校准",
+    "name": "level-adjustment",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "八级标题",
+    "name": "level-eight-title",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "五级标题",
+    "name": "level-five-title",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "四级标题",
+    "name": "level-four-title",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "九级标题",
+    "name": "level-nine-title",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "七级标题",
+    "name": "level-seven-title",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "六级标题",
+    "name": "level-six-title",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "接入链接",
+    "name": "link-in",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "左链接",
+    "name": "link-left",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "链接",
+    "name": "link-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "向外连接",
+    "name": "link-out",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "右连接",
+    "name": "link-right",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "链接",
+    "name": "link-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "列表",
+    "name": "list",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "字母列表",
+    "name": "list-alphabet",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "列表",
+    "name": "list-bottom",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "多选列表",
+    "name": "list-checkbox",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "失败列表",
+    "name": "list-fail",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "列表",
+    "name": "list-middle",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "数字列表",
+    "name": "list-numbers",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "列表",
+    "name": "list-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "成功列表",
+    "name": "list-success",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "列表",
+    "name": "list-top",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "列表2",
+    "name": "list-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "锁定",
+    "name": "lock",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "关锁",
+    "name": "lock-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "魔法棒",
+    "name": "magic-wand",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "多对多",
+    "name": "many-to-many",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "垂直居中",
+    "name": "margin",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "水平居中",
+    "name": "margin-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "遮罩",
+    "name": "mask-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "合并",
+    "name": "merge",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "合并单元格",
+    "name": "merge-cells",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "脑图",
+    "name": "mind-mapping",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "大纲视图",
+    "name": "mindmap-list",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "思维导图",
+    "name": "mindmap-map",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "移到底部",
+    "name": "minus-the-bottom",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "移到顶部",
+    "name": "minus-the-top",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "修改",
+    "name": "modify",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "修改",
+    "name": "modify-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "更多",
+    "name": "more-four",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "马赛克",
+    "name": "mosaic",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "移动",
+    "name": "move-in-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "移动",
+    "name": "move-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "多图轮播",
+    "name": "multi-picture-carousel",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "自然模式",
+    "name": "natural-mode",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "创建",
+    "name": "newlybuild",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "下一步",
+    "name": "next",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "禁止拍照",
+    "name": "no-shooting",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "方头节点",
+    "name": "node-flat",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "圆头节点",
+    "name": "node-round",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "平头节点",
+    "name": "node-square",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "全局缩小",
+    "name": "off-screen",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "一对多",
+    "name": "one-to-many",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "一对一",
+    "name": "one-to-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "有序列表",
+    "name": "ordered-list",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "整体缩小",
+    "name": "overall-reduction",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "字母段落",
+    "name": "paragraph-alphabet",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "段落折行",
+    "name": "paragraph-break",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "段落折行",
+    "name": "paragraph-break-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "段落截断",
+    "name": "paragraph-cut",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "矩形段落",
+    "name": "paragraph-rectangle",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "圆形段落",
+    "name": "paragraph-round",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "三角段落",
+    "name": "paragraph-triangle",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "段落溢出",
+    "name": "paragraph-unfold",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "透视",
+    "name": "perspective",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "图片",
+    "name": "picture-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "大头钉",
+    "name": "pin",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "计划",
+    "name": "plan",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "井号",
+    "name": "pound",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "井号",
+    "name": "pound-sign",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "幻灯片",
+    "name": "powerpoint",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "比例缩放",
+    "name": "proportional-scaling",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "图钉",
+    "name": "pushpin",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "引用",
+    "name": "quote",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "单选",
+    "name": "radio-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "减少小数位",
+    "name": "reduce-decimal-places",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "收缩",
+    "name": "reduce-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "刷新",
+    "name": "refresh-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "编辑",
+    "name": "repair",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "返回",
+    "name": "return",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "镜头反转",
+    "name": "reverse-lens",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "反转相机",
+    "name": "reverse-lens-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "右栏",
+    "name": "right-bar",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "向右展开",
+    "name": "right-expand",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "旋转",
+    "name": "rotate-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "角度",
+    "name": "rotation-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "行高度",
+    "name": "row-height",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "等比缩放",
+    "name": "scale",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "扫描",
+    "name": "scan",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "扫描",
+    "name": "scanning",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "扫描",
+    "name": "scanning-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "分散对齐",
+    "name": "scatter-alignment",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "截屏",
+    "name": "screenshot",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "截图",
+    "name": "screenshot-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "截屏",
+    "name": "screenshot-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "选中",
+    "name": "selected",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "选中焦点",
+    "name": "selected-focus",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "下层",
+    "name": "send-backward",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "移到后面",
+    "name": "send-to-back",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "最下层",
+    "name": "sent-to-back",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "分享2",
+    "name": "share-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "快门优先",
+    "name": "shutter-priority",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "降序排序",
+    "name": "sort-amount-down",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "升序排序",
+    "name": "sort-amount-up",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "分裂",
+    "name": "split",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "拆分单元格",
+    "name": "split-cells",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "邮票",
+    "name": "stamp",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "星星",
+    "name": "star",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "伸展",
+    "name": "stretching",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "删除线",
+    "name": "strikethrough",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "减去下一层",
+    "name": "subtract-selection",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "减去上一层",
+    "name": "subtract-selection-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "合并",
+    "name": "sum",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "切换主题",
+    "name": "switch-themes",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "切换完成",
+    "name": "switching-done",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "裁剪",
+    "name": "tailoring",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "裁剪放大",
+    "name": "tailoring-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文字",
+    "name": "text",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文字加粗",
+    "name": "text-bold",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文字斜体",
+    "name": "text-italic",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文本旋转-下",
+    "name": "text-rotation-down",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文本旋转-左",
+    "name": "text-rotation-left",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文本旋转-无",
+    "name": "text-rotation-none",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文本旋转-上",
+    "name": "text-rotation-up",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文本样式",
+    "name": "text-style",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文本样式",
+    "name": "text-style-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文字下划线",
+    "name": "text-underline",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文本换行-溢出",
+    "name": "text-wrap-overflow",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文本换行-截断",
+    "name": "text-wrap-truncation",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文字域",
+    "name": "textarea",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "标题级别",
+    "name": "title-level",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "顶栏",
+    "name": "top-bar",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "翻译",
+    "name": "translation",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "解组",
+    "name": "ungroup",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "合并选择",
+    "name": "union-selection",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "链接断开",
+    "name": "unlink",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "解锁",
+    "name": "unlock",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "开锁",
+    "name": "unlock-one",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "无序列表",
+    "name": "unordered-list",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "上传日志",
+    "name": "upload-logs",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "垂直间距",
+    "name": "vertical-spacing-between-items",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "垂直整理",
+    "name": "vertical-tidy-up",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "垂直居中对齐",
+    "name": "vertically-centered",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "视频",
+    "name": "video-two",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "卡片查看模式",
+    "name": "view-grid-card",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "详情查看模式",
+    "name": "view-grid-detail",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "列表查看模式",
+    "name": "view-grid-list",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "取景器",
+    "name": "viewfinder",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "文档",
+    "name": "word",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "写作",
+    "name": "write",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "编辑撰写",
+    "name": "writing-fluently",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  },
+  {
+    "title": "压缩文件",
+    "name": "zip",
+    "category": "Edit",
+    "categoryCN": "编辑"
+  }
+]

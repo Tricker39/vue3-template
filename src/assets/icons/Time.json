@@ -1,0 +1,104 @@
+[
+  {
+    "title": "闹钟",
+    "name": "alarm-clock",
+    "category": "Time",
+    "categoryCN": "时间日期"
+  },
+  {
+    "title": "大钟表",
+    "name": "big-clock",
+    "category": "Time",
+    "categoryCN": "时间日期"
+  },
+  {
+    "title": "日历",
+    "name": "calendar-dot",
+    "category": "Time",
+    "categoryCN": "时间日期"
+  },
+  {
+    "title": "日历",
+    "name": "calendar-thirty",
+    "category": "Time",
+    "categoryCN": "时间日期"
+  },
+  {
+    "title": "日历",
+    "name": "calendar-thirty-two",
+    "category": "Time",
+    "categoryCN": "时间日期"
+  },
+  {
+    "title": "日历",
+    "name": "calendar-three",
+    "category": "Time",
+    "categoryCN": "时间日期"
+  },
+  {
+    "title": "仪表盘",
+    "name": "dashboard",
+    "category": "Time",
+    "categoryCN": "时间日期"
+  },
+  {
+    "title": "历史记录",
+    "name": "history",
+    "category": "Time",
+    "categoryCN": "时间日期"
+  },
+  {
+    "title": "智能手表",
+    "name": "iwatch",
+    "category": "Time",
+    "categoryCN": "时间日期"
+  },
+  {
+    "title": "加载",
+    "name": "loading-three",
+    "category": "Time",
+    "categoryCN": "时间日期"
+  },
+  {
+    "title": "雷达",
+    "name": "radar-two",
+    "category": "Time",
+    "categoryCN": "时间日期"
+  },
+  {
+    "title": "速度",
+    "name": "speed",
+    "category": "Time",
+    "categoryCN": "时间日期"
+  },
+  {
+    "title": "速度",
+    "name": "speed-one",
+    "category": "Time",
+    "categoryCN": "时间日期"
+  },
+  {
+    "title": "秒表",
+    "name": "stopwatch",
+    "category": "Time",
+    "categoryCN": "时间日期"
+  },
+  {
+    "title": "计时器",
+    "name": "stopwatch-start",
+    "category": "Time",
+    "categoryCN": "时间日期"
+  },
+  {
+    "title": "时间",
+    "name": "time",
+    "category": "Time",
+    "categoryCN": "时间日期"
+  },
+  {
+    "title": "手表",
+    "name": "watch",
+    "category": "Time",
+    "categoryCN": "时间日期"
+  }
+]

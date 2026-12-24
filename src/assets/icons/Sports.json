@@ -1,0 +1,506 @@
+[
+  {
+    "title": "空气自行车",
+    "name": "air-bike",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "射箭",
+    "name": "archers-bow",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "射箭",
+    "name": "archery",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "竞技场",
+    "name": "arena",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "徽章",
+    "name": "badge-two",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "羽毛球",
+    "name": "badminton",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "电子秤",
+    "name": "balance-one",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "精灵球",
+    "name": "baokemeng",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "棒球",
+    "name": "baseball",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "棒球棍",
+    "name": "baseball-bat",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "篮球",
+    "name": "basketball",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "篮球架1",
+    "name": "basketball-one",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "篮球架",
+    "name": "basketball-stand",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "台球黑八",
+    "name": "black-eight",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "保留球",
+    "name": "bottom-bar-one",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "保龄球",
+    "name": "bowling",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "拳击",
+    "name": "boxing",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "拳击1",
+    "name": "boxing-one",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "棋盘",
+    "name": "checkerboard",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "西洋棋",
+    "name": "chess",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "国际象棋",
+    "name": "chess-one",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "篮球场",
+    "name": "court",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "冰壶",
+    "name": "curling",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "潜水瓶",
+    "name": "diving-bottle",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "潜水装",
+    "name": "diving-suit",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "杠铃",
+    "name": "dumbbel-line",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "健身",
+    "name": "dumbbell",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "健身",
+    "name": "fitness",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "五星徽章",
+    "name": "five-star-badge",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "脚",
+    "name": "foot",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "足球",
+    "name": "football",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "金牌",
+    "name": "gold-medal",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "金牌",
+    "name": "gold-medal-two",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "高尔夫球场",
+    "name": "golf-course",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "功夫",
+    "name": "gongfu",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "体操2",
+    "name": "gymnastics",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "体操1",
+    "name": "gymnastics-one",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "心跳",
+    "name": "heartbeat",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "头盔",
+    "name": "helmet",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "曲棍球",
+    "name": "hockey",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "跳",
+    "name": "jump",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "功夫",
+    "name": "kungfu",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "肌肉",
+    "name": "muscle",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "打篮球",
+    "name": "play-basketball",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "打排球",
+    "name": "play-volleyball",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "骑自行车",
+    "name": "riding",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "吊环",
+    "name": "rings",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "溜冰鞋",
+    "name": "rollerskates",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "跳绳",
+    "name": "rope-skipping",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "跳绳",
+    "name": "rope-skipping-one",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "划船",
+    "name": "rowing",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "橄榄球",
+    "name": "rugby",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "橄榄球1",
+    "name": "rugby-one",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "帆船",
+    "name": "sailboat",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "比分牌",
+    "name": "scoreboard",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "滑板",
+    "name": "skate",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "溜冰鞋",
+    "name": "skating",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "滑雪",
+    "name": "skiing-nordic",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "足球",
+    "name": "soccer",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "足球1",
+    "name": "soccer-one",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "垒球",
+    "name": "softball",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "钉鞋",
+    "name": "spikedshoes",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "陀螺",
+    "name": "spinning-top",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "运动",
+    "name": "sport",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "运动",
+    "name": "sporting",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "拉伸",
+    "name": "stretching-one",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "游泳池",
+    "name": "swimming-pool",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "游泳圈",
+    "name": "swimming-ring",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "乒乓球",
+    "name": "tabletennis",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "靶标",
+    "name": "target-one",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "枪靶",
+    "name": "target-two",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "网球",
+    "name": "tennis",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "瘦身",
+    "name": "thin",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "火炬",
+    "name": "torch",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "毛巾",
+    "name": "towel",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "跑步机",
+    "name": "treadmill",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "跑步机1",
+    "name": "treadmill-one",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "跑步机",
+    "name": "treadmill-two",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "排球",
+    "name": "volleyball",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "水球",
+    "name": "waterpolo",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "水球1",
+    "name": "waterpolo-one",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "举重",
+    "name": "weightlifting",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "吹哨",
+    "name": "whistling",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  },
+  {
+    "title": "翼装飞行",
+    "name": "wingsuit-flying",
+    "category": "Sports",
+    "categoryCN": "体育运动"
+  }
+]

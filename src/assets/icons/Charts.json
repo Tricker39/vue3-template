@@ -1,0 +1,410 @@
+[
+  {
+    "title": "活动源",
+    "name": "activity-source",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "分析",
+    "name": "analysis",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "区域图",
+    "name": "area-map",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "计算",
+    "name": "arithmetic",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "计算",
+    "name": "arithmetic-one",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "平均值",
+    "name": "average",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "广播",
+    "name": "broadcast-one",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "气泡图",
+    "name": "bubble-chart",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "子弹图",
+    "name": "bullet-map",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "按修改日期排序",
+    "name": "change-date-sort",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "关系图",
+    "name": "chart-graph",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "条形图",
+    "name": "chart-histogram",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "条形图",
+    "name": "chart-histogram-one",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "条形图",
+    "name": "chart-histogram-two",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "折线图",
+    "name": "chart-line",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "折线面积图",
+    "name": "chart-line-area",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "饼图",
+    "name": "chart-pie",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "占比图",
+    "name": "chart-proportion",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "环形图",
+    "name": "chart-ring",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "散点图",
+    "name": "chart-scatter",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "K线图",
+    "name": "chart-stock",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "按创建日期排序",
+    "name": "creation-date-sort",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "数据库",
+    "name": "data",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "数据",
+    "name": "data-all",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "数据到达",
+    "name": "data-arrival",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "数据",
+    "name": "data-four",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "数据空",
+    "name": "data-null",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "数据",
+    "name": "data-one",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "数据看板",
+    "name": "data-screen",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "数据表",
+    "name": "data-sheet",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "数据",
+    "name": "data-three",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "数据",
+    "name": "data-two",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "按截止日期排序",
+    "name": "deadline-sort",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "心电图",
+    "name": "electrocardiogram",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "按结束时间排序",
+    "name": "end-time-sort",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "按跟进日期排序",
+    "name": "follow-up-date-sort",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "表格",
+    "name": "form",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "直方图",
+    "name": "histogram",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "kagi图",
+    "name": "kagi-map",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "马斯洛金字塔",
+    "name": "maslow-pyramids",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "材料3",
+    "name": "material-three",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "最大值",
+    "name": "maximum",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "最小值",
+    "name": "min",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "多播",
+    "name": "multicast",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "消极动态",
+    "name": "negative-dynamics",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "抛物线",
+    "name": "parabola",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "进度",
+    "name": "pie",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "进度5",
+    "name": "pie-five",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "进度4",
+    "name": "pie-four",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "进度1",
+    "name": "pie-one",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "进度7",
+    "name": "pie-seven",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "进度6",
+    "name": "pie-six",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "进度3",
+    "name": "pie-three",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "进度2",
+    "name": "pie-two",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "数据透视表",
+    "name": "pivot-table",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "积极动态",
+    "name": "positive-dynamics",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "雷达图",
+    "name": "radar-chart",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "排行榜",
+    "name": "ranking",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "排行榜",
+    "name": "ranking-list",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "按最近浏览量排序",
+    "name": "recent-views-sort",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "正弦曲线",
+    "name": "sinusoid",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "幻灯片",
+    "name": "slide",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "幻灯片",
+    "name": "slide-two",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "按开始时间排序",
+    "name": "start-time-sort",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "时间线",
+    "name": "timeline",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "单播",
+    "name": "unicast",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "垂直时间线",
+    "name": "vertical-timeline",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  },
+  {
+    "title": "维恩图",
+    "name": "viencharts",
+    "category": "Charts",
+    "categoryCN": "数据图表"
+  }
+]

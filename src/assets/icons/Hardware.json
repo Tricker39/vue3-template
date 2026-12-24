@@ -1,0 +1,1340 @@
+[
+  {
+    "title": "计算机添加",
+    "name": "add-computer",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "空调",
+    "name": "air-conditioning",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "AirPlay",
+    "name": "airplay",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "星号键",
+    "name": "asterisk-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "电池故障",
+    "name": "battery-failure",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "电池充电",
+    "name": "battery-storage",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "电池提示",
+    "name": "battery-tips",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "电池",
+    "name": "battery-working-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "自行车",
+    "name": "bike",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "插头",
+    "name": "bolt-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "收音机",
+    "name": "broadcast-radio",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "大巴",
+    "name": "bus",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "计算器",
+    "name": "calculator",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "计算器",
+    "name": "calculator-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "摄像头",
+    "name": "camera-five",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "监控录像",
+    "name": "camera-four",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "摄像头",
+    "name": "camera-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "智能摄像头",
+    "name": "camera-three",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "相机",
+    "name": "camera-two",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "汽车",
+    "name": "car",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "光盘",
+    "name": "cd",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "充电宝",
+    "name": "charging-treasure",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "芯片",
+    "name": "chip",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "云存储",
+    "name": "cloud-storage",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "计算机代码",
+    "name": "code-computer",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "笔记本电脑代码",
+    "name": "code-laptop",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "计算机收藏",
+    "name": "collect-computer",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "笔记本电脑收集",
+    "name": "collect-laptop",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "电脑",
+    "name": "computer",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "计算机",
+    "name": "computer-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "控制器",
+    "name": "control",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "芯片",
+    "name": "cpu",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "咖啡杯",
+    "name": "cup",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "仪表盘",
+    "name": "dashboard-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "仪表盘",
+    "name": "dashboard-two",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "数据服务器",
+    "name": "data-server",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "删除键",
+    "name": "delete-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "台灯",
+    "name": "desk-lamp",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "设备",
+    "name": "devices",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "电子表",
+    "name": "digital-watches",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "计算机禁用",
+    "name": "disabled-computer",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "笔记本电脑禁用",
+    "name": "disabled-laptop",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "磁盘",
+    "name": "disk",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "U盘1",
+    "name": "disk-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "U盘2",
+    "name": "disk-two",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "顶灯",
+    "name": "dome-light",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "计算机下载",
+    "name": "download-computer",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "笔记本电脑下载",
+    "name": "download-laptop",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "无人机",
+    "name": "drone",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "无人机",
+    "name": "drone-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "DVI",
+    "name": "dvi",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "按键八",
+    "name": "eight-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "电熨斗",
+    "name": "electric-iron",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "智能门锁",
+    "name": "electronic-door-lock",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "电子锁关",
+    "name": "electronic-locks-close",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "电子锁开",
+    "name": "electronic-locks-open",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "触电笔",
+    "name": "electronic-pen",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "回车键",
+    "name": "enter-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "回车键",
+    "name": "enter-key-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "计算机错误",
+    "name": "error-computer",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "网口关",
+    "name": "ethernet-off",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "网口开",
+    "name": "ethernet-on",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "F8",
+    "name": "f-eight-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "F5",
+    "name": "f-five-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "F4",
+    "name": "f-four-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "Fn",
+    "name": "f-n-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "F9",
+    "name": "f-nine-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "F1",
+    "name": "f-one-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "F7",
+    "name": "f-seven-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "F6",
+    "name": "f-six-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "F3",
+    "name": "f-three-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "F2",
+    "name": "f-two-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "F0",
+    "name": "f-zero-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "按键五",
+    "name": "five-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "手电筒",
+    "name": "flashlight",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "按键四",
+    "name": "four-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "游戏机",
+    "name": "game-console",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "移动游戏机",
+    "name": "game-console-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "游戏手柄",
+    "name": "game-three",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "游戏机",
+    "name": "gamepad",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "运动相机",
+    "name": "gopro",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "吹风机",
+    "name": "hair-dryer-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "手绘板",
+    "name": "hand-painted-plate",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "硬盘",
+    "name": "hard-disk",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "移动硬盘",
+    "name": "hard-disk-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "井号键",
+    "name": "hashtag-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "HDD",
+    "name": "hdd",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "HDMI线",
+    "name": "hdmi-cable",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "HDMI接口",
+    "name": "hdmi-connector",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "耳机",
+    "name": "headset-two",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "从动装置",
+    "name": "hunting-gear",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "苹果电脑iMac",
+    "name": "i-mac",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "感应锁",
+    "name": "induction-lock",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "对讲机",
+    "name": "intercom",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "Ipad",
+    "name": "ipad",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "平板电脑",
+    "name": "ipad-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "苹果手机",
+    "name": "iphone",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "智能手表",
+    "name": "iwatch-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "苹果智能手表",
+    "name": "iwatch-two",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "热水壶",
+    "name": "kettle",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "键盘",
+    "name": "keyboard",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "键盘",
+    "name": "keyboard-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "节能灯",
+    "name": "lamp",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "笔记本",
+    "name": "laptop",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "笔记本电脑",
+    "name": "laptop-computer",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "笔记本电脑",
+    "name": "laptop-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "计算机锁定",
+    "name": "locking-computer",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "笔记本电脑锁定",
+    "name": "locking-laptop",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "访达",
+    "name": "mac-finder",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "主机",
+    "name": "master",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "储存卡",
+    "name": "memory",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "存储卡",
+    "name": "memory-card",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "记忆卡",
+    "name": "memory-card-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "储存器",
+    "name": "memory-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "微型SD",
+    "name": "micro-sd",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "微单",
+    "name": "micro-slr-camera",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "麦克风",
+    "name": "microphone",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "收音器",
+    "name": "microphone-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "显微镜",
+    "name": "microscope-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "微波炉",
+    "name": "microwave-oven",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "微波炉",
+    "name": "microwaves",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "微型存储卡",
+    "name": "mini-sd-card",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "监控摄像头",
+    "name": "monitor-camera",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "显示器",
+    "name": "monitor-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "鼠标",
+    "name": "mouse",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "鼠标",
+    "name": "mouse-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "多功能刀",
+    "name": "multi-function-knife",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "云办公",
+    "name": "network-drive",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "计算机",
+    "name": "new-computer",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "按键九",
+    "name": "nine-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "按键一",
+    "name": "one-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "平板电脑",
+    "name": "pad",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "绘制屏",
+    "name": "painted-screen",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "手机",
+    "name": "phone",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "电话",
+    "name": "phone-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "留声机",
+    "name": "phonograph",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "插头",
+    "name": "plug",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "插电头",
+    "name": "plug-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "插头2",
+    "name": "power-supply",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "插头1",
+    "name": "power-supply-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "打印机",
+    "name": "printer",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "打印机",
+    "name": "printer-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "打印机",
+    "name": "printer-two",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "投影仪",
+    "name": "projector",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "投影机",
+    "name": "projector-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "放映机",
+    "name": "projector-three",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "投影仪",
+    "name": "projector-two",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "收音机",
+    "name": "radio",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "收音机",
+    "name": "radio-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "接收器",
+    "name": "receiver",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "播放器",
+    "name": "record-player",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "遥控器",
+    "name": "remote-control",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "遥控器",
+    "name": "remote-control-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "机器人2",
+    "name": "robot",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "机器人1",
+    "name": "robot-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "火箭",
+    "name": "rocket-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "圆形插座",
+    "name": "round-socket",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "路由器",
+    "name": "router",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "路由器",
+    "name": "router-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "RS",
+    "name": "rs-male",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "SD卡",
+    "name": "sd",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "存储卡",
+    "name": "sd-card",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "印章",
+    "name": "seal",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "服务器",
+    "name": "server",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "计算机设置",
+    "name": "setting-computer",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "笔记本电脑设置",
+    "name": "setting-laptop",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "按键七",
+    "name": "seven-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "剃须刀",
+    "name": "shaver",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "信号塔",
+    "name": "signal-tower",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "电话卡",
+    "name": "sim",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "储存卡",
+    "name": "sim-card",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "按键六",
+    "name": "six-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "附件",
+    "name": "slave",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "太阳能",
+    "name": "solar-energy",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "固态硬盘",
+    "name": "solid-state-disk",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "音响",
+    "name": "sound",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "音响",
+    "name": "sound-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "音响",
+    "name": "speaker",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "喇叭",
+    "name": "speaker-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "SSD",
+    "name": "ssd",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "订书机",
+    "name": "stapler",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "立体声",
+    "name": "stereo-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "储存卡1",
+    "name": "storage-card-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "储存卡2",
+    "name": "storage-card-two",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "保险箱",
+    "name": "strongbox",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "地铁",
+    "name": "subway",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "监控摄像头",
+    "name": "surveillance-cameras",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "监控摄像头",
+    "name": "surveillance-cameras-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "监控摄像头",
+    "name": "surveillance-cameras-two",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "任天堂游戏",
+    "name": "switch-nintendo",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "开关",
+    "name": "switch-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "台灯",
+    "name": "table-lamp",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "望远镜",
+    "name": "telescope",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "按键三",
+    "name": "three-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "霹雳接口",
+    "name": "thunderbolt",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "计时器",
+    "name": "timer",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "马桶",
+    "name": "toilet",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "送货车",
+    "name": "transporter",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "货车",
+    "name": "truck",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "喇叭",
+    "name": "trumpet",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "电视",
+    "name": "tv",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "电视",
+    "name": "tv-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "按键二",
+    "name": "two-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "磁带",
+    "name": "type-drive",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "U盘",
+    "name": "u-disk",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "计算机上传",
+    "name": "upload-computer",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "笔记本电脑上传",
+    "name": "upload-laptop",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "数据接口",
+    "name": "usb",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "U盘",
+    "name": "usb-memory-stick",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "微型USB1",
+    "name": "usb-micro-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "微型USB2",
+    "name": "usb-micro-two",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "数据接口",
+    "name": "usb-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "TypeC",
+    "name": "usb-type-c",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "吸尘器",
+    "name": "vacuum-cleaner",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "摄像机1",
+    "name": "videocamera",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "摄像机2",
+    "name": "videocamera-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "虚拟现实眼镜",
+    "name": "virtual-reality-glasses",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "VR 眼镜",
+    "name": "vr-glasses",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "洗衣机",
+    "name": "washing-machine",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "洗衣机1",
+    "name": "washing-machine-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "手表",
+    "name": "watch-one",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "网络摄像头",
+    "name": "webcam",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  },
+  {
+    "title": "按键零",
+    "name": "zero-key",
+    "category": "Hardware",
+    "categoryCN": "硬件"
+  }
+]

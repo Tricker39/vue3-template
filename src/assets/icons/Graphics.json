@@ -1,0 +1,110 @@
+[
+  {
+    "title": "菱形1",
+    "name": "diamond-one",
+    "category": "Graphics",
+    "categoryCN": "几何图形"
+  },
+  {
+    "title": "菱形3",
+    "name": "diamond-three",
+    "category": "Graphics",
+    "categoryCN": "几何图形"
+  },
+  {
+    "title": "菱形2",
+    "name": "diamond-two",
+    "category": "Graphics",
+    "categoryCN": "几何图形"
+  },
+  {
+    "title": "六边形1",
+    "name": "hexagon-one",
+    "category": "Graphics",
+    "categoryCN": "几何图形"
+  },
+  {
+    "title": "八边形",
+    "name": "octagon",
+    "category": "Graphics",
+    "categoryCN": "几何图形"
+  },
+  {
+    "title": "椭圆形",
+    "name": "oval-one",
+    "category": "Graphics",
+    "categoryCN": "几何图形"
+  },
+  {
+    "title": "平行四边形",
+    "name": "parallelogram",
+    "category": "Graphics",
+    "categoryCN": "几何图形"
+  },
+  {
+    "title": "五边形",
+    "name": "pentagon-one",
+    "category": "Graphics",
+    "categoryCN": "几何图形"
+  },
+  {
+    "title": "四边形",
+    "name": "quadrilateral",
+    "category": "Graphics",
+    "categoryCN": "几何图形"
+  },
+  {
+    "title": "矩形",
+    "name": "rectangle",
+    "category": "Graphics",
+    "categoryCN": "几何图形"
+  },
+  {
+    "title": "矩形1",
+    "name": "rectangle-one",
+    "category": "Graphics",
+    "categoryCN": "几何图形"
+  },
+  {
+    "title": "小矩形",
+    "name": "rectangle-small",
+    "category": "Graphics",
+    "categoryCN": "几何图形"
+  },
+  {
+    "title": "直角形",
+    "name": "right-angle",
+    "category": "Graphics",
+    "categoryCN": "几何图形"
+  },
+  {
+    "title": "圆形",
+    "name": "round",
+    "category": "Graphics",
+    "categoryCN": "几何图形"
+  },
+  {
+    "title": "方形",
+    "name": "square",
+    "category": "Graphics",
+    "categoryCN": "几何图形"
+  },
+  {
+    "title": "小方形",
+    "name": "square-small",
+    "category": "Graphics",
+    "categoryCN": "几何图形"
+  },
+  {
+    "title": "梯形",
+    "name": "trapezoid",
+    "category": "Graphics",
+    "categoryCN": "几何图形"
+  },
+  {
+    "title": "三角形",
+    "name": "triangle",
+    "category": "Graphics",
+    "categoryCN": "几何图形"
+  }
+]

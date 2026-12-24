@@ -1,0 +1,152 @@
+[
+  {
+    "title": "海滩雨伞",
+    "name": "beach-umbrella",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "床头柜",
+    "name": "bedside",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "床头柜",
+    "name": "bedside-two",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "壁炉",
+    "name": "boiler",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "咖啡机",
+    "name": "coffee-machine",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "煮锅",
+    "name": "cooking-pot",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "门把手",
+    "name": "door-handle",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "双人床",
+    "name": "double-bed",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "扇子",
+    "name": "fan",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "地板",
+    "name": "floor-tile",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "吹风机",
+    "name": "hair-dryer",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "晾衣架",
+    "name": "hanger",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "衣架",
+    "name": "hanger-two",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "请勿打扫",
+    "name": "hotel-do-not-clean",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "请打扫",
+    "name": "hotel-please-clean",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "熨斗",
+    "name": "iron",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "熨斗坏了",
+    "name": "iron-disable",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "熨斗",
+    "name": "iron-three",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "熨斗",
+    "name": "iron-two",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "淋浴喷头",
+    "name": "shower-head",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "单人床",
+    "name": "single-bed",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "沙发",
+    "name": "sofa",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "沙发",
+    "name": "sofa-two",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "阳台",
+    "name": "terrace",
+    "category": "Life",
+    "categoryCN": "生活"
+  },
+  {
+    "title": "浴缸",
+    "name": "tub",
+    "category": "Life",
+    "categoryCN": "生活"
+  }
+]

@@ -1,0 +1,608 @@
+[
+  {
+    "title": "飞机加速",
+    "name": "acceleration",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "飞机",
+    "name": "airplane",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "飞机窗口",
+    "name": "airplane-window",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "飞机窗口",
+    "name": "airplane-window-one",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "抛锚",
+    "name": "anchor-two",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "航空",
+    "name": "aviation",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "行李延误",
+    "name": "baggage-delay",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "刹车片",
+    "name": "brake-pads",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "公交",
+    "name": "bus-one",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "公交车",
+    "name": "bus-two",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "缆车",
+    "name": "cable-car",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "野营",
+    "name": "camp",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "汽车电瓶",
+    "name": "car-battery",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "插入",
+    "name": "check-in",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "鸡尾酒",
+    "name": "cocktail",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "椰子树",
+    "name": "coconut-tree",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "指南针",
+    "name": "compass-one",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "托运",
+    "name": "consignment",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "航海",
+    "name": "cruise",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "下降",
+    "name": "descend",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "潜水",
+    "name": "diving",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "地球仪",
+    "name": "earth",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "安检",
+    "name": "enquire",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "垂钓",
+    "name": "fishing",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "旗子",
+    "name": "flag",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "飞行气流",
+    "name": "flight-airflow",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "飞行安全",
+    "name": "flight-safety",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "军舰",
+    "name": "frigate",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "检票机",
+    "name": "gate-machine",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "全球",
+    "name": "globe",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "汽车导航",
+    "name": "gps",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "指示牌",
+    "name": "guide-board",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "高铁",
+    "name": "high-speed-rail",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "民宿",
+    "name": "homestay",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "热气球",
+    "name": "hot-air-balloon",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "飞行巡航",
+    "name": "in-flight",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "国际化",
+    "name": "international",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "旅行",
+    "name": "journey",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "降落",
+    "name": "landing",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "风景区",
+    "name": "landscape",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "已定位",
+    "name": "local",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "本地",
+    "name": "local-pin",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "本地",
+    "name": "local-two",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "行李箱",
+    "name": "luggage",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "手动挡",
+    "name": "manual-gear",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "地图距离",
+    "name": "map-distance",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "地图",
+    "name": "map-draw",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "地图道路",
+    "name": "map-road",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "地图",
+    "name": "map-road-two",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "地图",
+    "name": "map-two",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "标记",
+    "name": "mark",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "山",
+    "name": "mountain",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "摩托",
+    "name": "mounted",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "导航",
+    "name": "navigation",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "降落伞",
+    "name": "parachute",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "停车场",
+    "name": "parking",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "护照",
+    "name": "passport-one",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "三角旗",
+    "name": "pennant",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "旅行照",
+    "name": "photograph",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "星球",
+    "name": "planet",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "金字塔",
+    "name": "pyramid-one",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "铁路",
+    "name": "railway",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "重新定位",
+    "name": "repositioning",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "休闲",
+    "name": "resting",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "骑术",
+    "name": "riding-one",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "道路",
+    "name": "road",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "路锥",
+    "name": "road-cone",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "马路1",
+    "name": "road-one",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "方向标识",
+    "name": "road-sign",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "方向标识",
+    "name": "road-sign-both",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "火箭",
+    "name": "rocket",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "往返飞",
+    "name": "round-trip",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "帆船1",
+    "name": "sailboat-one",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "航行",
+    "name": "sailing",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "凉鞋",
+    "name": "sandals",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "自拍杆",
+    "name": "selfie",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "出发",
+    "name": "set-off",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "乘凉",
+    "name": "shade",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "船",
+    "name": "ship",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "方向盘",
+    "name": "steering-wheel",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "日光浴",
+    "name": "sunbath",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "日出",
+    "name": "sunrise",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "落日",
+    "name": "sunset",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "遮阳篷",
+    "name": "sunshade",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "飞机起飞",
+    "name": "take-off",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "起飞",
+    "name": "take-off-one",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "出租车",
+    "name": "taxi",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "帐篷",
+    "name": "tent",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "帐篷旗帜",
+    "name": "tent-banner",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "影院",
+    "name": "theater",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "票务检查",
+    "name": "tickets-checked",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "门票",
+    "name": "tickets-one",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "门票",
+    "name": "tickets-two",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "旅游巴士",
+    "name": "tour-bus",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "火车",
+    "name": "train",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "转机",
+    "name": "transfer",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "运送车",
+    "name": "transport",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "宇宙",
+    "name": "universal",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "椰树",
+    "name": "vacation",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "轮椅",
+    "name": "wheelchair",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  },
+  {
+    "title": "世界",
+    "name": "world",
+    "category": "Travel",
+    "categoryCN": "交通旅游"
+  }
+]

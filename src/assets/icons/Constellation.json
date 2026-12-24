@@ -1,0 +1,74 @@
+[
+  {
+    "title": "水瓶座",
+    "name": "aquarius",
+    "category": "Constellation",
+    "categoryCN": "星座"
+  },
+  {
+    "title": "白羊座",
+    "name": "aries",
+    "category": "Constellation",
+    "categoryCN": "星座"
+  },
+  {
+    "title": "巨蟹座",
+    "name": "cancer",
+    "category": "Constellation",
+    "categoryCN": "星座"
+  },
+  {
+    "title": "摩羯座",
+    "name": "capricornus",
+    "category": "Constellation",
+    "categoryCN": "星座"
+  },
+  {
+    "title": "双子座",
+    "name": "gemini",
+    "category": "Constellation",
+    "categoryCN": "星座"
+  },
+  {
+    "title": "狮子座",
+    "name": "leo",
+    "category": "Constellation",
+    "categoryCN": "星座"
+  },
+  {
+    "title": "天秤座",
+    "name": "libra",
+    "category": "Constellation",
+    "categoryCN": "星座"
+  },
+  {
+    "title": "双鱼座",
+    "name": "pisces",
+    "category": "Constellation",
+    "categoryCN": "星座"
+  },
+  {
+    "title": "射手座",
+    "name": "sagittarius",
+    "category": "Constellation",
+    "categoryCN": "星座"
+  },
+  {
+    "title": "天蝎座",
+    "name": "scorpio",
+    "category": "Constellation",
+    "categoryCN": "星座"
+  },
+  {
+    "title": "金牛座",
+    "name": "taurus",
+    "category": "Constellation",
+    "categoryCN": "星座"
+  },
+  {
+    "title": "处女座",
+    "name": "virgo",
+    "category": "Constellation",
+    "categoryCN": "星座"
+  }
+]

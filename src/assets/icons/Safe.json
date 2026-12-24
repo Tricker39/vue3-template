@@ -1,0 +1,110 @@
+[
+  {
+    "title": "警报",
+    "name": "alarm",
+    "category": "Safe",
+    "categoryCN": "安全 & 防护"
+  },
+  {
+    "title": "天平",
+    "name": "balance-two",
+    "category": "Safe",
+    "categoryCN": "安全 & 防护"
+  },
+  {
+    "title": "程序问题",
+    "name": "bug",
+    "category": "Safe",
+    "categoryCN": "安全 & 防护"
+  },
+  {
+    "title": "报错",
+    "name": "caution",
+    "category": "Safe",
+    "categoryCN": "安全 & 防护"
+  },
+  {
+    "title": "灭火器",
+    "name": "fire-extinguisher",
+    "category": "Safe",
+    "categoryCN": "安全 & 防护"
+  },
+  {
+    "title": "危害",
+    "name": "harm",
+    "category": "Safe",
+    "categoryCN": "安全 & 防护"
+  },
+  {
+    "title": "失衡天平",
+    "name": "imbalance",
+    "category": "Safe",
+    "categoryCN": "安全 & 防护"
+  },
+  {
+    "title": "钥匙",
+    "name": "key",
+    "category": "Safe",
+    "categoryCN": "安全 & 防护"
+  },
+  {
+    "title": "钥匙孔",
+    "name": "keyhole",
+    "category": "Safe",
+    "categoryCN": "安全 & 防护"
+  },
+  {
+    "title": "保护",
+    "name": "protect",
+    "category": "Safe",
+    "categoryCN": "安全 & 防护"
+  },
+  {
+    "title": "保护",
+    "name": "protection",
+    "category": "Safe",
+    "categoryCN": "安全 & 防护"
+  },
+  {
+    "title": "辐射",
+    "name": "radiation",
+    "category": "Safe",
+    "categoryCN": "安全 & 防护"
+  },
+  {
+    "title": "举报",
+    "name": "report",
+    "category": "Safe",
+    "categoryCN": "安全 & 防护"
+  },
+  {
+    "title": "安全",
+    "name": "shield",
+    "category": "Safe",
+    "categoryCN": "安全 & 防护"
+  },
+  {
+    "title": "安全增加",
+    "name": "shield-add",
+    "category": "Safe",
+    "categoryCN": "安全 & 防护"
+  },
+  {
+    "title": "雨伞",
+    "name": "umbrella",
+    "category": "Safe",
+    "categoryCN": "安全 & 防护"
+  },
+  {
+    "title": "雨伞",
+    "name": "umbrella-one",
+    "category": "Safe",
+    "categoryCN": "安全 & 防护"
+  },
+  {
+    "title": "雨伞",
+    "name": "umbrella-two",
+    "category": "Safe",
+    "categoryCN": "安全 & 防护"
+  }
+]

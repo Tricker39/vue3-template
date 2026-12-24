@@ -1,0 +1,200 @@
+[
+  {
+    "title": "广告",
+    "name": "ad",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "添加",
+    "name": "add",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "添加",
+    "name": "add-one",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "邮件符号",
+    "name": "at-sign",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "注意",
+    "name": "attention",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "错误",
+    "name": "big-x",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "比特币",
+    "name": "bitcoin",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "欧洲市场",
+    "name": "ce-marking",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "校验",
+    "name": "check",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "校验",
+    "name": "check-one",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "校验-小",
+    "name": "check-small",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "关闭",
+    "name": "close",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "关闭",
+    "name": "close-one",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "关闭-小",
+    "name": "close-small",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "版权符号",
+    "name": "copyright",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "正确的",
+    "name": "correct",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "除号",
+    "name": "division",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "错误",
+    "name": "error",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "字体大小",
+    "name": "font-size-two",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "禁止",
+    "name": "forbid",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "帮助",
+    "name": "help",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "信息",
+    "name": "info",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "减",
+    "name": "minus",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "更多3",
+    "name": "more-three",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "百分号",
+    "name": "percentage",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "加",
+    "name": "plus",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "加号",
+    "name": "plus-cross",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "减少",
+    "name": "reduce",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "减少",
+    "name": "reduce-one",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "成功",
+    "name": "success",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "符号",
+    "name": "symbol",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "商标符号",
+    "name": "trademark",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  },
+  {
+    "title": "VIP",
+    "name": "vip",
+    "category": "Character",
+    "categoryCN": "符号标识"
+  }
+]

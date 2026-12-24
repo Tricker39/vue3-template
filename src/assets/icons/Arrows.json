@@ -1,0 +1,824 @@
+[
+  {
+    "title": "传入4",
+    "name": "afferent-four",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "传入3",
+    "name": "afferent-three",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "下-箭头",
+    "name": "arrow-circle-down",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "左-箭头",
+    "name": "arrow-circle-left",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "右-箭头",
+    "name": "arrow-circle-right",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "上-箭头",
+    "name": "arrow-circle-up",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "箭头下",
+    "name": "arrow-down",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "箭头左",
+    "name": "arrow-left",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "箭头左下",
+    "name": "arrow-left-down",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "箭头左上",
+    "name": "arrow-left-up",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "箭头右",
+    "name": "arrow-right",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "箭头右下",
+    "name": "arrow-right-down",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "箭头右上",
+    "name": "arrow-right-up",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "箭头上",
+    "name": "arrow-up",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "返回",
+    "name": "back-one",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "更改",
+    "name": "change",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "圆形双下箭头",
+    "name": "circle-double-down",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "圆形双左箭头",
+    "name": "circle-double-left",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "圆形双右箭头",
+    "name": "circle-double-right",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "圆形双上箭头",
+    "name": "circle-double-up",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "圆形左下",
+    "name": "circle-left-down",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "圆形左上",
+    "name": "circle-left-up",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "圆形右下",
+    "name": "circle-right-down",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "圆形右上",
+    "name": "circle-right-up",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "点击缩起",
+    "name": "click-to-fold",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "收起文本域",
+    "name": "collapse-text-input",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "连接箭头",
+    "name": "connection-arrow",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "向下左角",
+    "name": "corner-down-left",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "向下右角",
+    "name": "corner-down-right",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "左角向下",
+    "name": "corner-left-down",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "左角向上",
+    "name": "corner-left-up",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "右角向下",
+    "name": "corner-right-down",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "右角向上",
+    "name": "corner-right-up",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "向上左角",
+    "name": "corner-up-left",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "向上右角",
+    "name": "corner-up-right",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "循环",
+    "name": "cycle",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "循环移动",
+    "name": "cycle-movement",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "双下",
+    "name": "double-down",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "双左",
+    "name": "double-left",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "双右",
+    "name": "double-right",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "双上",
+    "name": "double-up",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "下",
+    "name": "down",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "下-圆",
+    "name": "down-c",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "下1",
+    "name": "down-one",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "下-小",
+    "name": "down-small",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "下箭头-方",
+    "name": "down-square",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "下1",
+    "name": "down-two",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "下载",
+    "name": "download",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "下载1",
+    "name": "download-one",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "下载3",
+    "name": "download-three",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "下载2",
+    "name": "download-two",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "传出4",
+    "name": "efferent-four",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "传出3",
+    "name": "efferent-three",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "向下收起",
+    "name": "expand-down-one",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "展开文本域",
+    "name": "expand-text-input",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "Figma 选择箭头",
+    "name": "figma-flatten-selection",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "向上收起",
+    "name": "fold-up-one",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "全局放大1",
+    "name": "full-screen-one",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "全局放大2",
+    "name": "full-screen-two",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "前进",
+    "name": "go-ahead",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "下一曲",
+    "name": "go-end",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "上一曲",
+    "name": "go-start",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "输入",
+    "name": "incoming",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "安装",
+    "name": "install",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "左转",
+    "name": "invert-left",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "右转",
+    "name": "invert-right",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "左",
+    "name": "left",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "左-圆",
+    "name": "left-c",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "左1",
+    "name": "left-one",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "左-小",
+    "name": "left-small",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "左下-小",
+    "name": "left-small-down",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "左上-小",
+    "name": "left-small-up",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "左箭头-方",
+    "name": "left-square",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "左1",
+    "name": "left-two",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "进入",
+    "name": "login",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "退出",
+    "name": "logout",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "循环一次",
+    "name": "loop-once",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "收起菜单",
+    "name": "menu-fold",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "收起菜单1",
+    "name": "menu-fold-one",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "展开菜单",
+    "name": "menu-unfold",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "展开菜单1",
+    "name": "menu-unfold-one",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "向内移动",
+    "name": "move-in",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "新传入",
+    "name": "new-afferent",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "新传出",
+    "name": "new-efferent",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "全局缩小1",
+    "name": "off-screen-one",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "全局缩小2",
+    "name": "off-screen-two",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "传出",
+    "name": "outgoing",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "循环播放",
+    "name": "play-cycle",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "播放一次",
+    "name": "play-once",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "可回收",
+    "name": "recycling",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "回收池",
+    "name": "recycling-pool",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "重新",
+    "name": "redo",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "驳回",
+    "name": "reject",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "右",
+    "name": "right",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "右-圆",
+    "name": "right-c",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "右1",
+    "name": "right-one",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "右-小",
+    "name": "right-small",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "右下-小",
+    "name": "right-small-down",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "右上-小",
+    "name": "right-small-up",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "右箭头-方",
+    "name": "right-square",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "右1",
+    "name": "right-two",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "旋转",
+    "name": "rotate",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "横向旋转",
+    "name": "rotation-horizontal",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "纵向旋转",
+    "name": "rotation-vertical",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "发送",
+    "name": "send",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "发送1",
+    "name": "send-one",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "洗牌",
+    "name": "shuffle",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "洗牌",
+    "name": "shuffle-one",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "水平拖动",
+    "name": "sliding-horizontal",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "垂直拖动",
+    "name": "sliding-vertical",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "排序",
+    "name": "sort",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "排序",
+    "name": "sort-four",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "排序1",
+    "name": "sort-one",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "排序3",
+    "name": "sort-three",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "排序2",
+    "name": "sort-two",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "切换",
+    "name": "switch",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "去底部",
+    "name": "to-bottom",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "去底部1",
+    "name": "to-bottom-one",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "去左侧",
+    "name": "to-left",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "去右侧",
+    "name": "to-right",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "去顶部",
+    "name": "to-top",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "去顶部1",
+    "name": "to-top-one",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "双向数据互传",
+    "name": "transfer-data",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "趋势下降",
+    "name": "trending-down",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "趋势上升",
+    "name": "trending-up",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "撤销",
+    "name": "undo",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "上",
+    "name": "up",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "上-圆",
+    "name": "up-c",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "上1",
+    "name": "up-one",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "上-小",
+    "name": "up-small",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "上箭头-方",
+    "name": "up-square",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "上1",
+    "name": "up-two",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "上传",
+    "name": "upload",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "上传1",
+    "name": "upload-one",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "上传3",
+    "name": "upload-three",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "上传2",
+    "name": "upload-two",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  },
+  {
+    "title": "缩放",
+    "name": "zoom-internal",
+    "category": "Arrows",
+    "categoryCN": "箭头方向"
+  }
+]

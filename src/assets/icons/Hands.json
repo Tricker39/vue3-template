@@ -1,0 +1,398 @@
+[
+  {
+    "title": "坏的",
+    "name": "bad",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "差劲",
+    "name": "bad-one",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "踩",
+    "name": "bad-two",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "保佑",
+    "name": "bless",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "拜拜",
+    "name": "bye",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "鼓掌",
+    "name": "clap",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "点击",
+    "name": "click-tap",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "点击",
+    "name": "click-tap-two",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "招引",
+    "name": "come",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "理念共享",
+    "name": "concept-sharing",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "酷的",
+    "name": "cool",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "交货",
+    "name": "delivery",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "简单",
+    "name": "easy",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "空手",
+    "name": "empty",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "指纹",
+    "name": "fingerprint",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "指纹",
+    "name": "fingerprint-three",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "指纹",
+    "name": "fingerprint-two",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "第一",
+    "name": "first",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "拳头",
+    "name": "fist",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "五",
+    "name": "five",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "五",
+    "name": "five-five",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "勾引",
+    "name": "flirt",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "四",
+    "name": "four",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "四",
+    "name": "four-four",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "好的",
+    "name": "good",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "优秀",
+    "name": "good-one",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "赞",
+    "name": "good-two",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "向下指",
+    "name": "hand-down",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "手动拖动",
+    "name": "hand-drag",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "向左指",
+    "name": "hand-left",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "向右指",
+    "name": "hand-right",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "向上指",
+    "name": "hand-up",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "打招呼",
+    "name": "hi",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "承接",
+    "name": "hold",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "托起",
+    "name": "hold-interface",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "孕育",
+    "name": "hold-seeds",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "食指",
+    "name": "index-finger",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "马尤拉手势",
+    "name": "mayura-gesture",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "中指",
+    "name": "middle-finger",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "移动",
+    "name": "move",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "认可",
+    "name": "okay",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "一",
+    "name": "one",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "一",
+    "name": "one-one",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "打开",
+    "name": "open",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "手掌",
+    "name": "palm",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "指向",
+    "name": "point",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "指出",
+    "name": "point-out",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "点击",
+    "name": "press",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "重装",
+    "name": "reload",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "抱拳",
+    "name": "respect",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "摇滚指",
+    "name": "rock",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "摇滚手势",
+    "name": "rock-gesture",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "六",
+    "name": "six",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "弹指",
+    "name": "spider-man",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "招手",
+    "name": "swing",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "三",
+    "name": "three",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "三",
+    "name": "three-three",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "踩",
+    "name": "thumbs-down",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "赞",
+    "name": "thumbs-up",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "打开",
+    "name": "turn-on",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "二",
+    "name": "two",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "两个手指",
+    "name": "two-fingers",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "两只手",
+    "name": "two-hands",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "二",
+    "name": "two-two",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "胜利",
+    "name": "yep",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  },
+  {
+    "title": "放大",
+    "name": "zoom",
+    "category": "Hands",
+    "categoryCN": "手势动作"
+  }
+]

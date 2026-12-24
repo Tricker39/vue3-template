@@ -1,0 +1,434 @@
+[
+  {
+    "title": "拐杖",
+    "name": "a-cane",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "学士帽",
+    "name": "bachelor-cap",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "博士帽1",
+    "name": "bachelor-cap-one",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "博士帽2",
+    "name": "bachelor-cap-two",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "背包",
+    "name": "backpack",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "棒球帽",
+    "name": "baseball-cap",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "篮球服",
+    "name": "basketball-clothes",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "腰带",
+    "name": "belt",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "靴子",
+    "name": "boots",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "领结",
+    "name": "bow",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "公文包",
+    "name": "briefcase",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "厨师帽",
+    "name": "chef-hat",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "儿童帽",
+    "name": "children-cap",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "内裤",
+    "name": "clothes-briefs",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "开衫",
+    "name": "clothes-cardigan",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "圆领衫",
+    "name": "clothes-crew-neck",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "纸尿裤",
+    "name": "clothes-diapers",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "手套",
+    "name": "clothes-gloves",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "手套",
+    "name": "clothes-gloves-two",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "卫衣",
+    "name": "clothes-hoodie",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "裤子",
+    "name": "clothes-pants",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "短裤",
+    "name": "clothes-pants-short",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "运动裤",
+    "name": "clothes-pants-sweat",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "短裤",
+    "name": "clothes-short-sleeve",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "滑冰鞋",
+    "name": "clothes-skates",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "西装",
+    "name": "clothes-suit",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "帽衫",
+    "name": "clothes-sweater",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "高领毛衣",
+    "name": "clothes-turtleneck",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "风衣",
+    "name": "clothes-windbreaker",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "衣架",
+    "name": "coat-hanger",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "通勤包",
+    "name": "commuter-bag",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "皇冠帽",
+    "name": "crown-three",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "钻石项链",
+    "name": "diamond-necklace",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "钻戒",
+    "name": "diamond-ring",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "钻石",
+    "name": "diamonds",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "尿不湿",
+    "name": "diapers-one",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "礼服长裙",
+    "name": "full-dress-longuette",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "眼镜",
+    "name": "glasses",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "眼镜",
+    "name": "glasses-one",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "手提包",
+    "name": "handbag",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "中式汉服",
+    "name": "hanfu-chinese-style",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "衣架",
+    "name": "hanger-one",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "帽子",
+    "name": "hat",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "头饰",
+    "name": "headwear",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "高跟鞋",
+    "name": "high-heeled-shoes",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "圣剑",
+    "name": "holy-sword",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "魔术帽",
+    "name": "magic-hat",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "男士外套",
+    "name": "men-jacket",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "领带",
+    "name": "necktie",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "内裤",
+    "name": "panties",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "香水",
+    "name": "perfume",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "复古包",
+    "name": "retro-bag",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "短裙",
+    "name": "short-skirt",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "短裤",
+    "name": "shorts",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "冰鞋",
+    "name": "skates",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "拖鞋",
+    "name": "slippers",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "拖鞋",
+    "name": "slippers-one",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "袜子",
+    "name": "socks",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "巫师帽",
+    "name": "sorcerer-hat",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "草帽",
+    "name": "straw-hat",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "太阳帽",
+    "name": "sun-hat",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "毛衣",
+    "name": "sweater",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "泳装",
+    "name": "swimsuit",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "T恤",
+    "name": "t-shirt",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "单肩包",
+    "name": "the-single-shoulder-bag",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "主题",
+    "name": "theme",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "3D眼镜",
+    "name": "three-d-glasses",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "喇叭裤",
+    "name": "trousers-bell-bottoms",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "行李箱",
+    "name": "trunk",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "背心",
+    "name": "vest",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "女大衣",
+    "name": "women-coat",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  },
+  {
+    "title": "呢帽",
+    "name": "woolen-hat",
+    "category": "Clothes",
+    "categoryCN": "服饰"
+  }
+]

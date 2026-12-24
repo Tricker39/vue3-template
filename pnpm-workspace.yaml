@@ -1,5 +1,5 @@
 allowBuilds:
-  '@parcel/watcher': set this to true or false
+  '@parcel/watcher': true
 
 overrides:
   'vue': 'rc'
@@ -20,3 +20,7 @@ overrides:
 peerDependencyRules:
   allowAny:
     - 'vue'
+
+permissions:
+  vue-router:
+    skills: true

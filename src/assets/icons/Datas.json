@@ -1,0 +1,146 @@
+[
+  {
+    "title": "数据显示",
+    "name": "data-display",
+    "category": "Datas",
+    "categoryCN": "数据"
+  },
+  {
+    "title": "数据锁定",
+    "name": "data-lock",
+    "category": "Datas",
+    "categoryCN": "数据"
+  },
+  {
+    "title": "数据切换",
+    "name": "data-switching",
+    "category": "Datas",
+    "categoryCN": "数据"
+  },
+  {
+    "title": "数据用户",
+    "name": "data-user",
+    "category": "Datas",
+    "categoryCN": "数据"
+  },
+  {
+    "title": "数据库警示",
+    "name": "database-alert",
+    "category": "Datas",
+    "categoryCN": "数据"
+  },
+  {
+    "title": "数据库代码",
+    "name": "database-code",
+    "category": "Datas",
+    "categoryCN": "数据"
+  },
+  {
+    "title": "数据库配置",
+    "name": "database-config",
+    "category": "Datas",
+    "categoryCN": "数据"
+  },
+  {
+    "title": "数据库下载",
+    "name": "database-download",
+    "category": "Datas",
+    "categoryCN": "数据"
+  },
+  {
+    "title": "数据库进入",
+    "name": "database-enter",
+    "category": "Datas",
+    "categoryCN": "数据"
+  },
+  {
+    "title": "数据库错误",
+    "name": "database-fail",
+    "category": "Datas",
+    "categoryCN": "数据"
+  },
+  {
+    "title": "数据库第一",
+    "name": "database-first",
+    "category": "Datas",
+    "categoryCN": "数据"
+  },
+  {
+    "title": "数据库禁止",
+    "name": "database-forbid",
+    "category": "Datas",
+    "categoryCN": "数据"
+  },
+  {
+    "title": "数据库锁定",
+    "name": "database-lock",
+    "category": "Datas",
+    "categoryCN": "数据"
+  },
+  {
+    "title": "数据库网络",
+    "name": "database-network",
+    "category": "Datas",
+    "categoryCN": "数据"
+  },
+  {
+    "title": "数据库网络节点",
+    "name": "database-network-point",
+    "category": "Datas",
+    "categoryCN": "数据"
+  },
+  {
+    "title": "数据库节点",
+    "name": "database-point",
+    "category": "Datas",
+    "categoryCN": "数据"
+  },
+  {
+    "title": "数据库定位",
+    "name": "database-position",
+    "category": "Datas",
+    "categoryCN": "数据"
+  },
+  {
+    "title": "数据库电源",
+    "name": "database-power",
+    "category": "Datas",
+    "categoryCN": "数据"
+  },
+  {
+    "title": "数据库占比",
+    "name": "database-proportion",
+    "category": "Datas",
+    "categoryCN": "数据"
+  },
+  {
+    "title": "数据库搜索",
+    "name": "database-search",
+    "category": "Datas",
+    "categoryCN": "数据"
+  },
+  {
+    "title": "数据库设置",
+    "name": "database-setting",
+    "category": "Datas",
+    "categoryCN": "数据"
+  },
+  {
+    "title": "数据库成功",
+    "name": "database-success",
+    "category": "Datas",
+    "categoryCN": "数据"
+  },
+  {
+    "title": "数据库同步",
+    "name": "database-sync",
+    "category": "Datas",
+    "categoryCN": "数据"
+  },
+  {
+    "title": "数据库时间",
+    "name": "database-time",
+    "category": "Datas",
+    "categoryCN": "数据"
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "title": "电池充电",
+    "name": "battery-charge",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "电池没电",
+    "name": "battery-empty",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "电池满电",
+    "name": "battery-full",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "电池运行",
+    "name": "battery-working",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "开花",
+    "name": "bloom",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "花",
+    "name": "blossom",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "仙人掌",
+    "name": "cactus",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "圣诞树",
+    "name": "christmas-tree",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "松树",
+    "name": "christmas-tree-one",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "冠状病毒",
+    "name": "coronavirus",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "火热",
+    "name": "fire",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "火堆",
+    "name": "fire-two",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "果树",
+    "name": "fruiter",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "绿色新能源",
+    "name": "green-new-energy",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "叶子",
+    "name": "leaf",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "树叶",
+    "name": "leaves",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "叶子1",
+    "name": "leaves-one",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "叶子",
+    "name": "leaves-two",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "救生圈",
+    "name": "lifebuoy",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "莲花",
+    "name": "lotus",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "户外",
+    "name": "outdoor",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "风车",
+    "name": "pinwheel",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "波纹",
+    "name": "ripple",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "树苗",
+    "name": "sapling",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "幼苗",
+    "name": "seedling",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "树",
+    "name": "tree",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "树1",
+    "name": "tree-one",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "树",
+    "name": "tree-two",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "水资源",
+    "name": "water",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "水缺乏",
+    "name": "water-no",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "风车",
+    "name": "windmill",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  },
+  {
+    "title": "风车",
+    "name": "windmill-two",
+    "category": "Energy",
+    "categoryCN": "能源 & 生命"
+  }
+]

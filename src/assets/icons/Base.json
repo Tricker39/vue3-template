@@ -1,0 +1,332 @@
+[
+  {
+    "title": "瞄准",
+    "name": "aiming",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "全部",
+    "name": "all-application",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "法案",
+    "name": "bill",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "书签",
+    "name": "bookmark",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "书签",
+    "name": "bookmark-one",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "相机",
+    "name": "camera",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "配置",
+    "name": "config",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "删除",
+    "name": "delete-two",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "不喜欢",
+    "name": "dislike",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "不喜欢",
+    "name": "dislike-two",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "均衡器",
+    "name": "equalizer",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "女性",
+    "name": "female",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "汉堡图标",
+    "name": "hamburger-button",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "首页",
+    "name": "home",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "沙漏满",
+    "name": "hourglass-full",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "沙漏空",
+    "name": "hourglass-null",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "闪电",
+    "name": "lightning",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "喜欢",
+    "name": "like",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "加载",
+    "name": "loading",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "加载4",
+    "name": "loading-four",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "男性",
+    "name": "male",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "更多",
+    "name": "more",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "更多",
+    "name": "more-app",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "更多1",
+    "name": "more-one",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "更多2",
+    "name": "more-two",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "照片",
+    "name": "pic",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "开关",
+    "name": "power",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "预览-关闭",
+    "name": "preview-close",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "预览-关闭",
+    "name": "preview-close-one",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "预览-打开",
+    "name": "preview-open",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "雷达",
+    "name": "radar",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "刷新",
+    "name": "refresh",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "订阅",
+    "name": "rss",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "保存",
+    "name": "save",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "保存硬盘",
+    "name": "save-one",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "搜索",
+    "name": "search",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "设置",
+    "name": "setting",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "设置配置",
+    "name": "setting-config",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "设置",
+    "name": "setting-one",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "设置",
+    "name": "setting-three",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "设置",
+    "name": "setting-two",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "分享",
+    "name": "share",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "分享3",
+    "name": "share-three",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "睡眠",
+    "name": "sleep",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "系统",
+    "name": "system",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "标签",
+    "name": "tag",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "标签",
+    "name": "tag-one",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "提示",
+    "name": "tips",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "工具",
+    "name": "tool",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "翻译",
+    "name": "translate",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "不喜欢",
+    "name": "unlike",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "瀑布流横向",
+    "name": "waterfalls-h",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "瀑布流纵向",
+    "name": "waterfalls-v",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "放大",
+    "name": "zoom-in",
+    "category": "Base",
+    "categoryCN": "基础"
+  },
+  {
+    "title": "缩小",
+    "name": "zoom-out",
+    "category": "Base",
+    "categoryCN": "基础"
+  }
+]

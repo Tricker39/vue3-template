@@ -1,0 +1,188 @@
+[
+  {
+    "title": "美颜",
+    "name": "beauty",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "点击",
+    "name": "click",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "颜色滤镜",
+    "name": "color-filter",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "对比度",
+    "name": "contrast",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "对比",
+    "name": "contrast-view",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "对比",
+    "name": "contrast-view-circle",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "特效",
+    "name": "effects",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "擦除",
+    "name": "erase",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "人脸识别",
+    "name": "face-recognition",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "遮罩",
+    "name": "figma-mask",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "填充",
+    "name": "fill",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "翻转镜头",
+    "name": "flip-camera",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "游戏",
+    "name": "game-two",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "晶格图案",
+    "name": "lattice-pattern",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "加载",
+    "name": "loading-one",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "加载",
+    "name": "loading-two",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "磁铁",
+    "name": "magnet",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "面具",
+    "name": "mask-one",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "素材",
+    "name": "material",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "材质",
+    "name": "material-two",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "镜子",
+    "name": "mirror-one",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "图片1",
+    "name": "pic-one",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "回收站",
+    "name": "recycle-bin",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "逆向旋转",
+    "name": "reverse-rotation",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "旋转添加",
+    "name": "rotating-add",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "正向旋转",
+    "name": "rotating-forward",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "旋转",
+    "name": "rotation",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "扫描设置",
+    "name": "scan-setting",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "屏幕旋转",
+    "name": "screen-rotation",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "贴纸",
+    "name": "stickers",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  },
+  {
+    "title": "切换轨道",
+    "name": "switch-track",
+    "category": "Operate",
+    "categoryCN": "美颜调整"
+  }
+]

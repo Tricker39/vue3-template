@@ -1,0 +1,164 @@
+[
+  {
+    "title": "评论",
+    "name": "comment",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "评论",
+    "name": "comment-one",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "评论",
+    "name": "comments",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "沟通",
+    "name": "communication",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "信息",
+    "name": "message",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "表情信息",
+    "name": "message-emoji",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "信息失败",
+    "name": "message-failed",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "消息",
+    "name": "message-one",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "信息加密",
+    "name": "message-privacy",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "信息搜索",
+    "name": "message-search",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "信息安全",
+    "name": "message-security",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "信息已发送",
+    "name": "message-sent",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "信息成功",
+    "name": "message-success",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "未读消息",
+    "name": "message-unread",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "线上办公室",
+    "name": "online-meeting",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "电话呼叫",
+    "name": "phone-call",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "电话拨入",
+    "name": "phone-incoming",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "电话拨入",
+    "name": "phone-incoming-one",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "电话错过",
+    "name": "phone-missed",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "电话关闭",
+    "name": "phone-off",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "电拨拨出",
+    "name": "phone-outgoing",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "电拨拨出",
+    "name": "phone-outgoing-one",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "电话",
+    "name": "phone-telephone",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "视频电话",
+    "name": "phone-video-call",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "提示",
+    "name": "tips-one",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "话题",
+    "name": "topic",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  },
+  {
+    "title": "话题讨论",
+    "name": "topic-discussion",
+    "category": "Communicate",
+    "categoryCN": "交流沟通"
+  }
+]

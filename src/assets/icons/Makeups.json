@@ -1,0 +1,278 @@
+[
+  {
+    "title": "发簪",
+    "name": "afro-pick",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "理发刷",
+    "name": "barber-brush",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "理发剪",
+    "name": "barber-clippers",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "美容仪",
+    "name": "beauty-instrument",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "刀片",
+    "name": "blade",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "梳子",
+    "name": "comb",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "护发素",
+    "name": "conditioner",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "化妆刷",
+    "name": "cosmetic-brush",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "胡子",
+    "name": "english-mustache",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "眼眉",
+    "name": "eyebrow",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "脸粉",
+    "name": "face-powder",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "洗面奶",
+    "name": "facial-cleanser",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "指甲",
+    "name": "fingernail",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "粉底液",
+    "name": "foundation-makeup",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "发梳",
+    "name": "hair-brush",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "发夹",
+    "name": "hair-clip",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "护手霜",
+    "name": "hand-cream",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "洗手",
+    "name": "handwashing",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "洗手液",
+    "name": "handwashing-fluid",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "保健品",
+    "name": "health-products",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "首饰",
+    "name": "jewelry",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "唇彩",
+    "name": "lip-gloss",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "唇纹身",
+    "name": "lip-tattoo",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "口红",
+    "name": "lipstick",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "口红1",
+    "name": "lipstick-one",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "乳液",
+    "name": "lotion",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "美容",
+    "name": "makeups",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "睫毛膏",
+    "name": "mascara",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "按摩椅",
+    "name": "massage-chair",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "按摩椅1",
+    "name": "massage-chair-one",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "按摩椅",
+    "name": "massage-table",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "镜子",
+    "name": "mirror",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "镜子2",
+    "name": "mirror-two",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "嘴巴",
+    "name": "mouth",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "指甲油",
+    "name": "nail-polish",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "指甲油1",
+    "name": "nail-polish-one",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "化妆刷",
+    "name": "paint",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "香水瓶",
+    "name": "perfumer-bottle",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "剃刀",
+    "name": "razor",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "线轮",
+    "name": "reel",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "剪刀",
+    "name": "scissors",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "剃须刀",
+    "name": "shaver-one",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "刮胡泡",
+    "name": "shaving",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "泡泡",
+    "name": "soap-bubble",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "蜡烛沐浴",
+    "name": "spa-candle",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  },
+  {
+    "title": "直剃刀",
+    "name": "straight-razor",
+    "category": "Makeups",
+    "categoryCN": "化妆美妆"
+  }
+]
