@@ -5,11 +5,15 @@
     <button @click="changeIcon">change icon</button>
     <Icon :icon="icon" />
     <button @click="toggleIcon">变化</button>
+    <IconSelector v-model="selectedIcon" />
+    <p>当前选中的图标：{{ selectedIcon }} <Icon :icon="category+':'+selectedIcon" /></p>
   </div>
 </template>
 <script setup lang="ts">
 import { Icon } from "@iconify/vue";
 import {ref} from "vue"
+import IconSelector from "@/components/IconSelector.vue"
+const selectedIcon = ref("")
 const icon = ref("")
 const category = ref("icon-park-outline")
 const changeIcon = () => {
