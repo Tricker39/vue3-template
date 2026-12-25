@@ -5,7 +5,7 @@
     <button @click="changeIcon">change icon</button>
     <Icon :icon="icon" />
     <button @click="toggleIcon">变化</button>
-    <div style="width: 560px; color: red;font-size: 26px;vertical-align: middle;">
+    <div id="test" style="width: 560px; font-size: 26px;vertical-align: middle;">
       <IconSelector v-model="selectedIcon" />
       <p>当前选中的图标：{{ selectedIcon }} <Icon :icon="category + ':' + selectedIcon" /></p>
     </div>
@@ -26,12 +26,15 @@ const toggleIcon = () => {
   icon.value = category.value + ':eyes'
 }
 </script>
-<style>
+<style lang="scss">
 @media (min-width: 1024px) {
   .about {
     min-height: 100vh;
     display: flex;
     align-items: center;
   }
+}
+#test{
+  color: $primary-color;
 }
 </style>
