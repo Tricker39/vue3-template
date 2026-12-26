@@ -50,7 +50,7 @@
 </template>
 
 <script setup lang="ts">
-import { computed, onBeforeUnmount, onMounted, ref, useTemplateRef, watch } from 'vue'
+// import { computed, onBeforeUnmount, onMounted, ref, useTemplateRef, watch } from 'vue'
 
 const visible = defineModel<boolean>({ default: false })
 const galleryRef = useTemplateRef<HTMLElement>('galleryRef')

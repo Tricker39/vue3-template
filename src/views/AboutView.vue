@@ -24,7 +24,7 @@
 <script setup lang="ts">
 import { Icon } from '@iconify/vue'
 import { ref } from 'vue'
-import IconSelector from '@/components/IconSelector.vue'
+// import IconSelector from '@/components/IconSelector.vue'
 const selectedIcon = ref('')
 const icon = ref('')
 const category = ref('icon-park-outline')
