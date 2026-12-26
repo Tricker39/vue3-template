@@ -19,7 +19,7 @@ export default defineConfig({
     UnoCSS(),
     AutoImport({
       imports: ['vue', 'vue-router'], // '@vueuse/core'
-      dts: 'types/auto-imports.d.ts',
+      dts: 'src/types/auto-imports.d.ts',
     }),
     Components({
       // relative paths to the directory to search for components.
@@ -32,7 +32,7 @@ export default defineConfig({
       resolvers: [],
       // generate `components.d.ts` global declarations,
       // also accepts a path for custom filename
-      dts: 'types/components.d.ts',
+      dts: 'src/types/components.d.ts',
       // Allow subdirectories as namespace prefix for components.
       directoryAsNamespace: true,
       // Subdirectory paths for ignoring namespace prefixes
