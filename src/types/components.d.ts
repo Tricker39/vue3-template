@@ -12,33 +12,33 @@ export {}
 /* prettier-ignore */
 declare module 'vue' {
   export interface GlobalComponents {
-    HelloWorld: typeof import('./../src/components/HelloWorld.vue')['default']
-    IconSelector: typeof import('./../src/components/IconSelector.vue')['default']
-    IconsIconCommunity: typeof import('./../src/components/icons/IconCommunity.vue')['default']
-    IconsIconDocumentation: typeof import('./../src/components/icons/IconDocumentation.vue')['default']
-    IconsIconEcosystem: typeof import('./../src/components/icons/IconEcosystem.vue')['default']
-    IconsIconSupport: typeof import('./../src/components/icons/IconSupport.vue')['default']
-    IconsIconTooling: typeof import('./../src/components/icons/IconTooling.vue')['default']
-    ImageViewer: typeof import('./../src/components/ImageViewer.vue')['default']
+    HelloWorld: typeof import('./../components/HelloWorld.vue')['default']
+    IconSelector: typeof import('./../components/IconSelector.vue')['default']
+    IconsIconCommunity: typeof import('./../components/icons/IconCommunity.vue')['default']
+    IconsIconDocumentation: typeof import('./../components/icons/IconDocumentation.vue')['default']
+    IconsIconEcosystem: typeof import('./../components/icons/IconEcosystem.vue')['default']
+    IconsIconSupport: typeof import('./../components/icons/IconSupport.vue')['default']
+    IconsIconTooling: typeof import('./../components/icons/IconTooling.vue')['default']
+    ImageViewer: typeof import('./../components/ImageViewer.vue')['default']
     RouterLink: typeof import('vue-router')['RouterLink']
     RouterView: typeof import('vue-router')['RouterView']
-    TheWelcome: typeof import('./../src/components/TheWelcome.vue')['default']
-    WelcomeItem: typeof import('./../src/components/WelcomeItem.vue')['default']
+    TheWelcome: typeof import('./../components/TheWelcome.vue')['default']
+    WelcomeItem: typeof import('./../components/WelcomeItem.vue')['default']
   }
 }
 
 // For TSX support
 declare global {
-  const HelloWorld: typeof import('./../src/components/HelloWorld.vue')['default']
-  const IconSelector: typeof import('./../src/components/IconSelector.vue')['default']
-  const IconsIconCommunity: typeof import('./../src/components/icons/IconCommunity.vue')['default']
-  const IconsIconDocumentation: typeof import('./../src/components/icons/IconDocumentation.vue')['default']
-  const IconsIconEcosystem: typeof import('./../src/components/icons/IconEcosystem.vue')['default']
-  const IconsIconSupport: typeof import('./../src/components/icons/IconSupport.vue')['default']
-  const IconsIconTooling: typeof import('./../src/components/icons/IconTooling.vue')['default']
-  const ImageViewer: typeof import('./../src/components/ImageViewer.vue')['default']
+  const HelloWorld: typeof import('./../components/HelloWorld.vue')['default']
+  const IconSelector: typeof import('./../components/IconSelector.vue')['default']
+  const IconsIconCommunity: typeof import('./../components/icons/IconCommunity.vue')['default']
+  const IconsIconDocumentation: typeof import('./../components/icons/IconDocumentation.vue')['default']
+  const IconsIconEcosystem: typeof import('./../components/icons/IconEcosystem.vue')['default']
+  const IconsIconSupport: typeof import('./../components/icons/IconSupport.vue')['default']
+  const IconsIconTooling: typeof import('./../components/icons/IconTooling.vue')['default']
+  const ImageViewer: typeof import('./../components/ImageViewer.vue')['default']
   const RouterLink: typeof import('vue-router')['RouterLink']
   const RouterView: typeof import('vue-router')['RouterView']
-  const TheWelcome: typeof import('./../src/components/TheWelcome.vue')['default']
-  const WelcomeItem: typeof import('./../src/components/WelcomeItem.vue')['default']
+  const TheWelcome: typeof import('./../components/TheWelcome.vue')['default']
+  const WelcomeItem: typeof import('./../components/WelcomeItem.vue')['default']
 }

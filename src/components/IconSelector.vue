@@ -76,7 +76,30 @@ const iconFiles = import.meta.glob<IconItem[]>('@/assets/icons/*.json', {
   import: 'default',
 })
 
-const excludedCategories = new Set(['Weather', 'Sports', 'Emoji', 'Measurement', 'Constellation', 'Animals', 'Brand', 'Character', 'Clothes', 'Energy', 'Foods', 'Game', 'Graphics', 'Hands', 'Industry', 'Life', 'Makeups', 'Music', 'Operate'])
+const excludedCategories = new Set([
+  'Abstract',
+  'Animals',
+  'Baby',
+  'Brand',
+  'Character',
+  'Clothes',
+  'Constellation',
+  'Emoji',
+  'Energy',
+  'Foods',
+  'Game',
+  'Graphics',
+  'Hands',
+  'Industry',
+  'Life',
+  'Makeups',
+  'Measurement',
+  'Music',
+  'Operate',
+  'Sports',
+  'Travel',
+  'Weather',
+])
 
 const categories = Object.entries(iconFiles)
   .map(([path, icons]) => ({
