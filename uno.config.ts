@@ -31,4 +31,14 @@ export default defineConfig({
       ],
     },
   },
+  theme: {
+    colors: {
+      // primary: '#00bd7e',
+      // secondary: 'var(--uno-color-secondary)',
+      // destructive: 'var(--uno-color-destructive)',
+      // background: 'var(--uno-color-background)',
+      // input: 'var(--uno-color-input)',
+      // accent: 'var(--uno-color-accent)',
+    },
+  },
 })

@@ -10,6 +10,5 @@ viewer.open('https://example.com/a.png')
 <template>
   <main>
     <TheWelcome />
-
   </main>
 </template>

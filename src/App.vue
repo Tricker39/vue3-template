@@ -9,7 +9,9 @@ import HelloWorld from './components/HelloWorld.vue'
 
     <div class="wrapper">
       <HelloWorld msg="You did it!" />
-
+      <ui-button-button variant="default">点击</ui-button-button>
+      <ui-button-button variant="ghost">点击</ui-button-button>
+      <ui-button-button variant="link">点击</ui-button-button>
       <nav>
         <RouterLink to="/">Home</RouterLink>
         <RouterLink to="/about">About</RouterLink>
