@@ -29,6 +29,9 @@ importers:
       '@lucide/vue':
         specifier: ^1.96.0
         version: 1.96.0(vue@3.6.0-rc.21(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))
+      '@vueuse/core':
+        specifier: ^15.1.0
+        version: 15.1.0(vue@3.6.0-rc.21(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))
       axios:
         specifier: ^1.23.0
         version: 1.23.0(debug@4.4.3)
@@ -38,6 +41,9 @@ importers:
       cn:
         specifier: ^0.5.2
         version: 0.5.2
+      dayjs:
+        specifier: ^1.11.23
+        version: 1.11.23
       init:
         specifier: ^0.1.2
         version: 0.1.2
@@ -140,7 +146,7 @@ importers:
         version: 1.0.1(unocss-preset-animations@1.3.0(@unocss/preset-wind3@66.14.0)(unocss@66.14.0(@oxc-project/types@0.163.0)(cac@7.1.1)(rolldown@1.5.1)(srvx@1.0.11)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(stylus@0.57.0))))(unocss@66.14.0(@oxc-project/types@0.163.0)(cac@7.1.1)(rolldown@1.5.1)(srvx@1.0.11)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(stylus@0.57.0)))
       unplugin-auto-import:
         specifier: ^21.1.0
-        version: 21.1.0(@vueuse/core@14.4.0(vue@3.6.0-rc.21(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)))(oxc-parser@0.153.0)(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(stylus@0.57.0))
+        version: 21.1.0(@vueuse/core@15.1.0(vue@3.6.0-rc.21(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)))(oxc-parser@0.153.0)(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(stylus@0.57.0))
       unplugin-vue-components:
         specifier: ^32.1.0
         version: 32.1.0(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(stylus@0.57.0))(vue@3.6.0-rc.21(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))
@@ -1117,6 +1123,9 @@ packages:
   '@types/web-bluetooth@0.0.21':
     resolution: {integrity: sha512-oIQLCGWtcFZy2JW77j9k8nHzAOpqMHLQejDA48XXMWH6tjCQHz5RCFz1bzsmROyL6PUm+LLnUiI4BCn221inxA==}
 
+  '@types/web-bluetooth@0.0.22':
+    resolution: {integrity: sha512-4O7kU0Ut0irZvFyk3EvgDrzFYBQI80Puhkb65I7eV6WTZX4iOo5zoDrEfjDBRB7x5Stz31csoHO4hAjSiRTALw==}
+
   '@typescript-eslint/eslint-plugin@8.76.0':
     resolution: {integrity: sha512-zZlTnZBaPtAuFcbFsFjUU5DcAj47rn4YH6I1gmIt9KqWYwsSjVDM6Sw/HlahpynfX/a2tTu3ybRCqUeuLMWS2g==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
@@ -1512,11 +1521,27 @@ packages:
     peerDependencies:
       vue: '*'
 
+  '@vueuse/core@15.1.0':
+    resolution: {integrity: sha512-OuZ5ecLw/sikX0HFjlJM/p/PkfL0567Ntfov9G0jYlw92QqZpPVikZOoB1Mpe4unZ+7E/QQ+uFpEgAjj2FYRbw==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      vue: '*'
+
   '@vueuse/metadata@14.4.0':
     resolution: {integrity: sha512-swx/255R6JyHZFJhx845iz5CRWDZdCfvkZOpACWc5+c5WHcG24mv8gUT1WIdFQaHt6dq79rvILd9QnCWiyVm9g==}
 
+  '@vueuse/metadata@15.1.0':
+    resolution: {integrity: sha512-yHKFelRTdQdp7vdjXXEw68Wh9v8OgyxWm1v1aHbGM6Z4qbqHhB6QgB8MTNB76pZYh22wPeALCdr8qjShlxPBHA==}
+    engines: {node: '>=22'}
+
   '@vueuse/shared@14.4.0':
     resolution: {integrity: sha512-JRgY90Sz8DDtPMsaDflvPMp9xYk69JZAmbuDvAquUVXKr2gEjqtzGNTTthLfckH0BzBqvnu31gb4a8TGLRe79g==}
+    peerDependencies:
+      vue: '*'
+
+  '@vueuse/shared@15.1.0':
+    resolution: {integrity: sha512-JAbQLO+vOULt8MPR4oRbvstBuztTTMIX4LOfCGeBvp9JSgj5OppZDing3gKDrmlyUQvYYFSPIX4dxkfJgdsxWQ==}
+    engines: {node: '>=22'}
     peerDependencies:
       vue: '*'
 
@@ -1856,6 +1881,9 @@ packages:
   data-urls@8.0.0:
     resolution: {integrity: sha512-JQUCCK+/CAGbGGx618PlFZMXH81Jtj7t73CHv9dd/zVWvxgGT2zLFRjnKb+Ng46GIwcy+f7f88qd4duqllK+WQ==}
     engines: {node: ^22.14.0 || >=24.0.0}
+
+  dayjs@1.11.23:
+    resolution: {integrity: sha512-QDTCU0M0MxR3hQfnlDJfwekQiaanm1ubOD231u73WBckQ/fsamwRLiE2GBz6D3a/xF1NgfiDLJjXBa1hYOYTtQ==}
 
   debug@4.4.3:
     resolution: {integrity: sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==}
@@ -4583,6 +4611,8 @@ snapshots:
 
   '@types/web-bluetooth@0.0.21': {}
 
+  '@types/web-bluetooth@0.0.22': {}
+
   '@typescript-eslint/eslint-plugin@8.76.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0(jiti@2.7.0))(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))(eslint@10.17.0(jiti@2.7.0))(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)':
     dependencies:
       '@eslint-community/regexpp': 4.12.4
@@ -5161,9 +5191,22 @@ snapshots:
       '@vueuse/shared': 14.4.0(vue@3.6.0-rc.21(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))
       vue: 3.6.0-rc.21(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)
 
+  '@vueuse/core@15.1.0(vue@3.6.0-rc.21(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))':
+    dependencies:
+      '@types/web-bluetooth': 0.0.22
+      '@vueuse/metadata': 15.1.0
+      '@vueuse/shared': 15.1.0(vue@3.6.0-rc.21(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))
+      vue: 3.6.0-rc.21(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)
+
   '@vueuse/metadata@14.4.0': {}
 
+  '@vueuse/metadata@15.1.0': {}
+
   '@vueuse/shared@14.4.0(vue@3.6.0-rc.21(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))':
+    dependencies:
+      vue: 3.6.0-rc.21(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)
+
+  '@vueuse/shared@15.1.0(vue@3.6.0-rc.21(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))':
     dependencies:
       vue: 3.6.0-rc.21(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)
 
@@ -5485,6 +5528,8 @@ snapshots:
       whatwg-url: 17.3.2
     transitivePeerDependencies:
       - '@noble/hashes'
+
+  dayjs@1.11.23: {}
 
   debug@4.4.3:
     dependencies:
@@ -7152,7 +7197,7 @@ snapshots:
 
   unpipe@1.0.0: {}
 
-  unplugin-auto-import@21.1.0(@vueuse/core@14.4.0(vue@3.6.0-rc.21(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)))(oxc-parser@0.153.0)(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(stylus@0.57.0)):
+  unplugin-auto-import@21.1.0(@vueuse/core@15.1.0(vue@3.6.0-rc.21(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2)))(oxc-parser@0.153.0)(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(stylus@0.57.0)):
     dependencies:
       local-pkg: 1.2.1
       magic-string: 1.5.2
@@ -7161,7 +7206,7 @@ snapshots:
       unplugin: 3.8.0(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(stylus@0.57.0))
       unplugin-utils: 0.3.2
     optionalDependencies:
-      '@vueuse/core': 14.4.0(vue@3.6.0-rc.21(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))
+      '@vueuse/core': 15.1.0(vue@3.6.0-rc.21(typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.2))
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rsbuild/core'

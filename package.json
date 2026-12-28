@@ -18,9 +18,11 @@
   },
   "dependencies": {
     "@lucide/vue": "^1.96.0",
+    "@vueuse/core": "^15.1.0",
     "axios": "^1.23.0",
     "class-variance-authority": "^0.7.1",
     "cn": "^0.5.2",
+    "dayjs": "^1.11.23",
     "init": "^0.1.2",
     "pinia": "^4.1.0",
     "reka-ui": "^2.13.0",

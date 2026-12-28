@@ -18,7 +18,7 @@ export default defineConfig({
     }),
     UnoCSS(),
     AutoImport({
-      imports: ['vue', 'vue-router'], // '@vueuse/core'
+      imports: ['vue', 'vue-router', '@vueuse/core'],
       dts: 'src/types/auto-imports.d.ts',
     }),
     Components({
