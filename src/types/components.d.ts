@@ -23,6 +23,7 @@ declare module 'vue' {
     RouterLink: typeof import('vue-router')['RouterLink']
     RouterView: typeof import('vue-router')['RouterView']
     TheWelcome: typeof import('./../components/TheWelcome.vue')['default']
+    UiButtonButton: typeof import('./../components/ui/button/Button.vue')['default']
     WelcomeItem: typeof import('./../components/WelcomeItem.vue')['default']
   }
 }
@@ -40,5 +41,6 @@ declare global {
   const RouterLink: typeof import('vue-router')['RouterLink']
   const RouterView: typeof import('vue-router')['RouterView']
   const TheWelcome: typeof import('./../components/TheWelcome.vue')['default']
+  const UiButtonButton: typeof import('./../components/ui/button/Button.vue')['default']
   const WelcomeItem: typeof import('./../components/WelcomeItem.vue')['default']
 }
